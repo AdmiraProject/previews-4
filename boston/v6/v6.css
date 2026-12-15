@@ -1,7 +1,7 @@
 /* Colegio Universitario Boston — v3 (near-monochrome ink system, Inter 550/300, teal single accent) */
 :root{
   --ink:#041E42;--ink2:#15191B;--line:#2D3235;--slate:#4E5A61;--gray:#8D969B;--muted:#B8BDC0;--light:#EBEBEB;--off:#F7F7F7;--white:#fff;
-  --teal:#00BFB3;--chip:#055A55;--green:#05AF4A;--amber:#ED6B00;--link:#002ACF;
+  --teal:#00BFB3;--chip:#055A55;--green:#05AF4A;--amber:#5B4BA2;--link:#002ACF;
   --ease:cubic-bezier(.42,0,.18,1);
   --cub-font:'Montserrat',system-ui,sans-serif;--cub-ink:#041E42;--cub-muted:#4E5A61;--cub-bg:#fff;--cub-soft:#F7F7F7;--cub-line:#8D969B;
   --cub-accent:#041E42;--cub-accent-ink:#fff;--cub-radius:4px;--cub-btn-radius:100px;--cub-field-radius:3px;--cub-ok:#00BFB3
@@ -271,12 +271,12 @@ hr{border:0;margin:0}
 @keyframes wall{to{transform:translateX(-50%)}}
 /* mock wordmarks (full colour) */
 .w1{font-weight:800;letter-spacing:-.5px;color:#0F4C81}.w2{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:700;color:#392D71}.w3{font-weight:700;color:#392D71;letter-spacing:1.5px;text-transform:uppercase;font-size:16px!important}
-.w4{font-weight:300;color:#ED6B00;font-size:24px!important;letter-spacing:-.8px}.w5{font-weight:650;color:#0B7A75}.w6{font-weight:800;color:#ED6B00}
+.w4{font-weight:300;color:#5B4BA2;font-size:24px!important;letter-spacing:-.8px}.w5{font-weight:650;color:#0B7A75}.w6{font-weight:800;color:#5B4BA2}
 .w7{font-family:'Anton',sans-serif;color:#392D71;letter-spacing:1px;font-weight:400}.w8{font-weight:500;color:#5B4BA2;letter-spacing:.5px}.w9{font-family:'Bodoni Moda',serif;font-weight:700;color:#041E42}
 .w10{font-weight:700;color:#2E7D32;text-transform:uppercase;letter-spacing:2px;font-size:15px!important}.w11{font-weight:800;color:#5B4BA2}.w12{font-weight:600;color:#00BFB3}
 .w13{font-weight:700;color:#1A237E;font-style:italic}.w14{font-family:'Anton',sans-serif;color:#392D71;letter-spacing:.8px;font-weight:400}.w15{font-weight:300;color:#00A6A6;font-size:24px!important}
 .w16{font-weight:700;color:#0D47A1}.w17{font-weight:650;color:#392D71}.w18{font-weight:800;color:#C62828;letter-spacing:-.4px}.w19{font-weight:700;color:#00897B}
-.w20{font-weight:600;color:#558B2F}.w21{font-weight:600;color:#5B4BA2}.w22{font-family:'Anton',sans-serif;color:#37474F;letter-spacing:1px;font-weight:400}.w23{font-weight:800;color:#ED6B00}
+.w20{font-weight:600;color:#558B2F}.w21{font-weight:600;color:#5B4BA2}.w22{font-family:'Anton',sans-serif;color:#37474F;letter-spacing:1px;font-weight:400}.w23{font-weight:800;color:#5B4BA2}
 .wq{font-weight:800;color:#392D71}
 
 /* ================= S6 UPCOMING ================= */
@@ -894,7 +894,7 @@ hr{border:0;margin:0}
    single enroll action and small highlights, purples only as quiet category tints. */
 :root{
   --b26-navy:#041E42;--b26-navy-2:#0C2A57;--b26-navy-3:#021634;--b26-teal:#00BFB3;--b26-teal-d:#00A89E;--b26-teal-pale:#E3F6F4;
-  --b26-orange:#ED6B00;--b26-purple:#392D71;--b26-purple-2:#5B4BA2;--b26-lav:#ECEAF6;--b26-mist:#F4F6F9;
+  --b26-orange:rgb(237 107 0);--b26-purple:#392D71;--b26-purple-2:#5B4BA2;--b26-lav:#ECEAF6;--b26-mist:#F4F6F9;
   --font-family-heading:B26H,"Montserrat",system-ui,sans-serif;--font-family-body:"Montserrat",system-ui,sans-serif;
   --cub-font:"Montserrat",system-ui,sans-serif;--cub-ink:#041E42;--cub-accent:#041E42;
   --black-90:#041E42;--black-80:#0C2A57;--black-100:#021634;--cream:#F4F6F9;--stone:#E4E9F0;--black-30:#D3DAE4;--grey-50:#8C97A8;
@@ -913,7 +913,7 @@ html,body{font-family:"Montserrat",system-ui,sans-serif}
 .cb-surface-fade:before{background:linear-gradient(to bottom,#E3F6F4 0,transparent var(--cb-surface-fade,640px));opacity:.7}
 .cb-surface-grid:after{background:radial-gradient(60% 520px at 100% 0%,#00BFB3 0%,transparent 70%),radial-gradient(55% 480px at 0% 780px,#5B4BA2 0%,transparent 70%);opacity:.2}
 /* the one warm action: enroll buttons */
-.cb-header__cta,.cb-header [data-enroll].cb-button--primary{background:#ED6B00!important;border-bottom-color:#C85A00!important;color:#fff!important}
+.cb-header__cta,.cb-header [data-enroll].cb-button--primary{background:rgb(237 107 0)!important;border-bottom-color:rgb(200 90 0)!important;color:#fff!important}
 .cb-first-screen__gradient{background:radial-gradient(60% 55% at 100% 0%,#E3F6F4 0%,rgba(227,246,244,0) 70%),radial-gradient(45% 40% at 8% 10%,rgba(236,234,246,.8) 0%,rgba(236,234,246,0) 70%),radial-gradient(40% 40% at 85% 100%,rgba(236,234,246,.55) 0%,rgba(236,234,246,0) 70%),#fff!important}
 /* career hero: secondary CTA (client doc: Inscribite ahora | Descargá el plan de estudios) */
 .cb-hero-dl{display:inline-flex;align-items:center;gap:8px;align-self:center;font:500 16px/20px "Montserrat",system-ui,sans-serif;color:#041E42;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
@@ -923,9 +923,11 @@ html,body{font-family:"Montserrat",system-ui,sans-serif}
 .block-hero-main-1__button-container>.block-hero-main-1__badge{grid-column:1/-1}
 .block-hero-main-1__button-container>.cb-hero-dl{justify-self:start}
 @media (max-width:767px){.block-hero-main-1__button-container{grid-template-columns:1fr;row-gap:14px}.block-hero-main-1__button-container>.cb-hero-dl{justify-self:center}}
+/* QA Dec 15: Montserrat runs wider than the old face; keep the bento title to 2 lines on mobile */
+@media (max-width:767px){.cb-platform__tile-title--narrow{max-width:none!important;font-size:20px;line-height:26px}}
 /* v6 = v3 on the 2026 brand: the near-black ink system becomes Boston navy; teal stays the single accent */
 :root{--ink:#041E42;--ink2:#0A2850;--line:#22406B;--slate:#4E5F78;--gray:#8C97A8;--muted:#B6C0CE;--light:#E4E9F0;--off:#F4F6F9;
-  --chip:#00756E;--amber:#ED6B00;--link:#392D71;--cub-font:'Montserrat',system-ui,sans-serif;--cub-ink:#041E42;--cub-muted:#4E5F78;
+  --chip:#00756E;--amber:rgb(237 107 0);--link:#392D71;--cub-font:'Montserrat',system-ui,sans-serif;--cub-ink:#041E42;--cub-muted:#4E5F78;
   --cub-soft:#F4F6F9;--cub-line:#8C97A8;--cub-accent:#041E42}
 body{font-family:'Montserrat',system-ui,-apple-system,sans-serif}
 .hblog{background:var(--ink);color:#fff;padding:96px 0 120px;border-top:1px solid var(--line)}
@@ -945,3 +947,12 @@ body{font-family:'Montserrat',system-ui,-apple-system,sans-serif}
 
 /* mock company wordmarks (logged MOCK): one navy ink instead of 15 hues */
 .w1,.w2,.w3,.w4,.w5,.w6,.w7,.w8,.w9,.w10,.w11,.w12,.w13,.w14,.w15,.w16,.w17,.w18,.w19,.w20,.w21,.w22,.w23{color:#041E42!important;opacity:.82}
+
+/* QA Dec 15: enroll CTA is the only orange; calm chips, links, hex labels */
+.hdr-cta{background:rgb(237 107 0)!important;border-color:rgb(237 107 0)!important;color:#fff!important}
+.hdr-cta:hover{background:rgb(210 95 0)!important}
+.chip--now{background:#00BFB3;color:#041E42}
+.chip--limited{background:#ECEAF6;color:#041E42}
+.ar-body a,.cgc-d a,.xmore a{color:#392D71;text-decoration-color:rgba(57,45,113,.45)}
+.hex b{font-size:calc(var(--hs) * .17);letter-spacing:0}
+.mzsr-k{color:#5C6B82}

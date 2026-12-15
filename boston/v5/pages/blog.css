@@ -7,7 +7,7 @@
   --bl-ink-2: #333;
   --bl-muted: rgba(0, 0, 0, .5);
   --bl-teal: #00bfb3;
-  --bl-orange: #ed6b00;
+  --bl-orange: #5B4BA2;
   --bl-peach: #ECEAF6;
   --bl-teal-tint: #e0f7f5;
   --bl-chip-line: #ECEAF6;
@@ -55,7 +55,7 @@ body.pg-blog { background: var(--bl-bg); }
 .bl-chip { position: relative; box-sizing: border-box; display: flex; align-items: center; height: 32px; margin: 4px; padding: 5px 8px; border: 1px solid var(--bl-chip-line); border-radius: 8px; background: #fff; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, border-color .2s ease, color .2s ease; }
 .bl-chip__text { position: relative; font: 500 14px/18px var(--bl-text); color: var(--bl-ink); }
 .bl-chip--grad { padding: 6px 8px; border: 0; }
-.bl-chip__grad { position: absolute; inset: 0; border-radius: 8px; background: linear-gradient(71.76deg, #7fdcd5 2.88%, #bfefeb 31.28%, #ECEAF6 69%, #f58a33 100%); }
+.bl-chip__grad { position: absolute; inset: 0; border-radius: 8px; background: linear-gradient(71.76deg, #7fdcd5 2.88%, #EAF7F6 31.28%, #ECEAF6 69%, #392D71 100%); }
 .bl-chip--tint { background: var(--bl-peach); border-color: var(--bl-peach); }
 .bl-chip:hover { border-color: var(--bl-ink); }
 .bl-chip.is-active { background: var(--bl-ink); border-color: var(--bl-ink); }

@@ -1,11 +1,11 @@
 /* Colegio Universitario Boston — career page layout B (diplomados). Loaded after the version CSS.
-   Measured layout values; Boston palette: accent orange #ED6B00 (glow rgba(237,107,0,.4)), teal #00BFB3. */
+   Measured layout values; Boston palette: accent orange #5B4BA2 (glow rgba(91,75,162,.4)), teal #00BFB3. */
 
 /* certificate (centred, tilted) */
 .block-certificate-1{align-items:center;display:flex;flex-direction:column;max-width:746px}
 .block-certificate-1__title{color:var(--color-text-primary);font:var(--font-sans-header-48-medium);letter-spacing:-.01em;margin-bottom:var(--spacing-12);text-align:center}
 .block-certificate-1__images{border-radius:var(--border-radius-8);display:flex;justify-content:center;margin-top:var(--spacing-12);position:relative;width:100%}
-.block-certificate-1__image{box-shadow:10px 9px 250px rgba(237,107,0,.4);height:385px;object-fit:contain;transform:rotate(-3deg);width:auto}
+.block-certificate-1__image{box-shadow:10px 9px 250px rgba(91,75,162,.4);height:385px;object-fit:contain;transform:rotate(-3deg);width:auto}
 @media (max-width:1279px){.block-certificate-1__title{margin-bottom:var(--spacing-8)}.block-certificate-1__images{margin-top:var(--spacing-8)}}
 @media (max-width:767px){.block-wrapper-3.block-certificate-1{margin:0 16px;width:auto}.block-certificate-1__title{font:var(--font-sans-header-32-medium);letter-spacing:-.02em}.block-certificate-1__image{height:auto;width:100%}.block-certificate-1__images{width:96%}}
 /* certificate artwork (HTML, 1.285:1 like the measured image) */

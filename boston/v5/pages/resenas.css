@@ -1,6 +1,6 @@
 /* Colegio Universitario Boston — Reseñas / Reviews page (v1 + v2). Loaded after the version CSS.
    Values measured on the layout reference at 1440 and 390 (see research/qa/pages/resenas-parity.md). */
-.pg-resenas{--rv-ink:#041E42;--rv-ink2:#0C2A57;--rv-bg:#F4F6F9;--rv-orange:var(--orange-light,#F58A33);--rv-line:#dfdfdf;background:var(--rv-bg);color:var(--rv-ink)}
+.pg-resenas{--rv-ink:#041E42;--rv-ink2:#0C2A57;--rv-bg:#F4F6F9;--rv-orange:var(--orange-light,#392D71);--rv-line:#dfdfdf;background:var(--rv-bg);color:var(--rv-ink)}
 .pg-resenas main{background:var(--rv-bg);overflow-x:clip}
 .pg-resenas .rv-hero,.pg-resenas .rv-screen,.pg-resenas .rv-form{line-height:normal;font-family:var(--font-family-body);color:var(--rv-ink);-webkit-font-smoothing:antialiased}
 :where(.rv-hero,.rv-screen,.rv-form) :where(button){font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -10,7 +10,7 @@
 /* ---------- S1 hero ---------- */
 .rv-hero{position:relative;box-sizing:border-box;width:850px;max-width:calc(100% - 32px);margin:2px auto 90px;padding-top:30px;display:flex;flex-direction:column;align-items:center}
 .rv-hero>*{position:relative;z-index:1}
-.rv-hero__badge{align-self:flex-end;margin-right:124px;display:flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;height:42px;padding:12px 16px;border-radius:6px;background:var(--rv-orange);color:var(--rv-ink);font-size:14px;font-weight:500;line-height:18px;white-space:nowrap;box-shadow:8px 8px 16px rgba(245,138,51,.2)}
+.rv-hero__badge{align-self:flex-end;margin-right:124px;display:flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;height:42px;padding:12px 16px;border-radius:6px;background:var(--rv-orange);color:var(--rv-ink);font-size:14px;font-weight:500;line-height:18px;white-space:nowrap;box-shadow:8px 8px 16px rgba(57,45,113,.2)}
 .rv-hero__badge>svg:not(.rv-hero__tail){flex:none}
 .rv-hero__tail{position:absolute;top:41px;left:0;width:53px;height:16px;color:var(--rv-orange)}
 .rv-hero__h1{margin:0 0 24px;font-family:var(--font-family-heading);font-size:88px;line-height:84px;font-weight:700;letter-spacing:-.02em;text-align:center;color:var(--rv-ink)}
@@ -32,7 +32,7 @@
 .rv-logo-fb b{color:#0866FF;font-weight:600;font-size:25px;letter-spacing:-.03em}
 .rv-logo-survey b{font-size:14px;line-height:16px;font-weight:600;letter-spacing:0;text-align:left}
 .rv-logo-survey img{width:28px;height:28px;border-radius:6px;object-fit:contain}
-.rv-hero__blur{position:absolute!important;z-index:0!important;top:-70px;left:140px;width:570px;height:655px;background:radial-gradient(68.94% 68.94% at 50% 50%,rgba(245,138,51,.4) 12.62%,rgba(255,255,255,0));filter:blur(20px);opacity:.65;pointer-events:none}
+.rv-hero__blur{position:absolute!important;z-index:0!important;top:-70px;left:140px;width:570px;height:655px;background:radial-gradient(68.94% 68.94% at 50% 50%,rgba(57,45,113,.4) 12.62%,rgba(255,255,255,0));filter:blur(20px);opacity:.65;pointer-events:none}
 
 /* ---------- S2 reviews ---------- */
 .rv-screen{overflow:hidden}

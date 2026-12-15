@@ -1,6 +1,6 @@
-/* Colegio Universitario Boston — Empleabilidad page (v1/v2). Measured 1:1 layout; Boston skin (teal #00BFB3 / #BFEFEB / #008C84, orange #ED6B00). */
+/* Colegio Universitario Boston — Empleabilidad page (v1/v2). Measured 1:1 layout; Boston skin (teal #00BFB3 / #EAF7F6 / #008C84, orange #5B4BA2). */
 .pg-empl{background:#F4F6F9}
-.em-page{line-height:normal;--ink:#041E42;--cream:#F4F6F9;--g:#BFEFEB;--g2:#00BFB3;--g3:#008C84;--hd:var(--font-family-heading);--bd:var(--font-family-body);color:var(--ink);font-family:var(--bd);overflow-x:clip}
+.em-page{line-height:normal;--ink:#041E42;--cream:#F4F6F9;--g:#EAF7F6;--g2:#00BFB3;--g3:#008C84;--hd:var(--font-family-heading);--bd:var(--font-family-body);color:var(--ink);font-family:var(--bd);overflow-x:clip}
 .em-page *{box-sizing:border-box}
 .em-page mark{background:none;color:var(--g3)}
 .em-page p,.em-page h1,.em-page h2,.em-page h3,.em-page ul{margin:0}
@@ -89,7 +89,7 @@
 .em-call__tag{position:absolute;left:8px;bottom:8px;padding:4px 8px;border-radius:8px;background:rgba(0,0,0,.35);font-size:12px;line-height:16px;font-weight:500;color:#F4F6F9;white-space:nowrap}
 .em-call__btns,.em-session__btns{display:flex;gap:8px;justify-content:center}
 .em-call__btn{width:40px;height:40px;padding:12px;border-radius:10px;background:rgba(255,255,255,.2);color:#fff;display:flex}
-.em-call__btn--end{background:#ED6B00}
+.em-call__btn--end{background:#5B4BA2}
 .em-intro__desc{font-size:20px;line-height:24px;max-width:472px}
 .em-intro__bottom{display:flex;flex-direction:column;gap:8px}
 .em-intro__vcap{font-size:16px;line-height:20px;font-weight:500}
