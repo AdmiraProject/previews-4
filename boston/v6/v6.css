@@ -925,6 +925,7 @@ html,body{font-family:"Montserrat",system-ui,sans-serif}
 @media (max-width:767px){.block-hero-main-1__button-container{grid-template-columns:1fr;row-gap:14px}.block-hero-main-1__button-container>.cb-hero-dl{justify-self:center}}
 /* QA Dec 15: Montserrat runs wider than the old face; keep the bento title to 2 lines on mobile */
 @media (max-width:767px){.cb-platform__tile-title--narrow{max-width:none!important;font-size:20px;line-height:26px}}
+.cb-jobmarket__exp{min-width:0}.cb-jobmarket__tag{white-space:normal;text-align:center;max-width:100%}
 /* v6 = v3 on the 2026 brand: the near-black ink system becomes Boston navy; teal stays the single accent */
 :root{--ink:#041E42;--ink2:#0A2850;--line:#22406B;--slate:#4E5F78;--gray:#8C97A8;--muted:#B6C0CE;--light:#E4E9F0;--off:#F4F6F9;
   --chip:#00756E;--amber:rgb(237 107 0);--link:#392D71;--cub-font:'Montserrat',system-ui,sans-serif;--cub-ink:#041E42;--cub-muted:#4E5F78;

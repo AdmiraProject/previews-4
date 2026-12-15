@@ -2072,3 +2072,4 @@ html,body{font-family:"Montserrat",system-ui,sans-serif}
 @media (max-width:767px){.block-hero-main-1__button-container{grid-template-columns:1fr;row-gap:14px}.block-hero-main-1__button-container>.cb-hero-dl{justify-self:center}}
 /* QA Dec 15: Montserrat runs wider than the old face; keep the bento title to 2 lines on mobile */
 @media (max-width:767px){.cb-platform__tile-title--narrow{max-width:none!important;font-size:20px;line-height:26px}}
+.cb-jobmarket__exp{min-width:0}.cb-jobmarket__tag{white-space:normal;text-align:center;max-width:100%}
