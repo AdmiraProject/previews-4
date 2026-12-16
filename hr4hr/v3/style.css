@@ -352,3 +352,9 @@ ul { list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* ratings */
+.rt { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.rt-s { position: relative; display: inline-block; font-size: 16px; line-height: 1; letter-spacing: 2px; color: rgba(255, 255, 255, .22); white-space: nowrap; }
+.rt-s i { position: absolute; left: 0; top: 0; width: calc(var(--r) / 5 * 100%); overflow: hidden; color: #F5B301; font-style: normal; }
+.rt b { font: 500 13px/1 var(--mono); color: var(--cream); letter-spacing: .04em; }
