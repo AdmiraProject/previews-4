@@ -87,7 +87,7 @@
     var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), seeds = [], cols = 0, rows = 0, cell = cfg.cell;
     var glow = document.createElement('canvas'), g = glow.getContext('2d'), GS = 0.25;
     var visible = true, last = 0, t = 0;
-    var C = [[244, 232, 200], [222, 196, 132], [190, 156, 78], [160, 124, 50], [120, 86, 36], [88, 62, 26]];
+    var C = [[214, 226, 253], [160, 189, 250], [96, 141, 245], [51, 108, 240], [37, 80, 200], [24, 52, 140]];
     function mix(a, b, k) { return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k]; }
     function col(v) { v = Math.max(0, Math.min(0.999, v)) * (C.length - 1); var i = Math.floor(v); return mix(C[i], C[i + 1], v - i); }
     function size() {

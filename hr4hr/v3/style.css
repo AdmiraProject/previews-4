@@ -5,15 +5,15 @@
   --nav: rgba(1, 45, 51, .85);
   --cyan: #6EBFCA;        /* labels, "for" block */
   --ice: #C4EBF1;         /* selected member card */
-  --cream: #F8F4EB;       /* display headings */
+  --cream: #FBEDE8;       /* display headings */
   --gray: #6B7172;        /* card numbers, footer meta */
   --cta: #1D4348;         /* apply card */
   --foot: #001111;
-  --sand: #EEE8DB;        /* ghost hover border */
-  --gold: #AA893A;        /* Egregor accent: buttons */
-  --gold-h: #977A31;
-  --gold-l: #C9A65A;      /* accent text on dark */
-  --gold-soft: #F5EFE1;
+  --sand: #F3DED6;        /* ghost hover border */
+  --gold: #FF5C1B;        /* Egregor accent: buttons */
+  --gold-h: #E5470A;
+  --gold-l: #FF7A45;      /* accent text on dark */
+  --gold-soft: #FFE6DC;
   --ink: #002020;
   --white: #fff;
 
@@ -25,11 +25,11 @@
   /* application popup skin */
   --ap-font: var(--sans);
   --ap-head: var(--serif);
-  --ap-ink: #F8F4EB;
-  --ap-mute: rgba(248, 244, 235, .62);
+  --ap-ink: #FBEDE8;
+  --ap-mute: rgba(251, 237, 232, .62);
   --ap-bg: #012D33;
-  --ap-accent: #AA893A;
-  --ap-accent-on: #002020;
+  --ap-accent: #FF5C1B;
+  --ap-accent-on: #fff;
   --ap-radius: 25px;
   --ap-btn-radius: 24px;
   --ap-field-radius: 12px;
@@ -64,7 +64,7 @@ ul { list-style: none; }
 .mono-link:hover { color: var(--gold-l); }
 .link-ic:hover span, .link-ic:hover { text-decoration: underline; text-underline-offset: 3px; }
 .mono-link.gold { color: var(--gold-l); }
-.mono-link.gold:hover { color: #DDBE78; }
+.mono-link.gold:hover { color: #F68A5F; }
 .ar { flex: none; transition: transform .25s; }
 .link-ic:hover .ar { transform: translate(2px, -2px); }
 
