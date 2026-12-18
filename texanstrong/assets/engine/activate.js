@@ -176,6 +176,13 @@
     slot = null; root.querySelector('.ra-body').dataset.step = ''; root.hidden = false; document.documentElement.classList.add('ra-lock');
     requestAnimationFrame(function () { root.classList.add('is-open'); });
     track('activation_open', { model: model || 'any', flow: flow });
+    /* an inline form already collected valid details: go straight to booking */
+    if (prefill && prefill.verified) {
+      lead.phone = String(lead.phone || '').replace(/\D/g, ''); lead.cc = lead.cc || '+1'; delete lead.verified;
+      try { localStorage.setItem('tsb_lead', JSON.stringify(lead)); } catch (x) { }
+      track('lead_submit', { model: lead.model || 'any', flow: flow, source: 'inline' });
+      step2(); return;
+    }
     step1();
   }
   function close() {

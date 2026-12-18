@@ -256,7 +256,7 @@ button{font:inherit;cursor:pointer}
 .vsb{grid-column:2/12;padding:24px}
 .lbx{display:block;position:relative;height:32rem;background:var(--g100);box-shadow:0 40px 56px -24px #1e1e1e66;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%}
 .lbx img,.lbx video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.lbx .ovl{position:absolute;inset:0;background:#ffc69833;display:flex;align-items:center;justify-content:center}
+.lbx .ovl{position:absolute;inset:0;background:#0000002e;display:flex;align-items:center;justify-content:center}
 .lbx .pl{width:128px;height:128px;border-radius:50%;background:var(--o600);display:flex;align-items:center;justify-content:center;transition:transform .3s}
 .lbx:hover .pl{transform:scale(1.05)}
 .lbx .pl svg{width:44px;height:44px;margin-left:8px}
@@ -328,7 +328,7 @@ button{font:inherit;cursor:pointer}
 .frm select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 7.5l5 5 5-5' fill='none' stroke='%231e1e1e' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:2.5rem}
 .frm textarea{height:80px;resize:vertical;padding-top:.5rem}
 .frm input:focus,.frm select:focus,.frm textarea:focus{outline:0;border-color:var(--o600)}
-.frm .er{border-color:#d92d20}
+.frm .er{border-color:#d92d20;box-shadow:0 0 0 3px #d92d201f}
 .frm .pv{font-size:14.4px;line-height:21.6px;color:var(--g500);min-height:60px;display:flex;align-items:center;margin-top:8px}
 .frm .sb{width:100%;margin-top:1.25rem;background:var(--o600);color:#fff;border:0;border-radius:10px;padding:.85rem .625rem;font:500 1.125rem/1.5 var(--ff);transition:all .1s;cursor:pointer}
 .frm .sb:hover{background:var(--o700)}

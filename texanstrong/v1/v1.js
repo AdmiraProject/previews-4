@@ -133,12 +133,12 @@
       var g = function (n) { var el = f.elements[n]; return el ? el.value.trim() : ''; };
       var name = (g('first') + ' ' + g('last')).trim(), email = g('email'), phone = g('phone');
       var bad = false;
-      [['first', !!g('first')], ['email', /.+@.+\..+/.test(email)], ['phone', phone.replace(/\D/g, '').length >= 10]].forEach(function (c) {
+      [['first', !!g('first')], ['last', !!g('last')], ['service', !!g('service')], ['email', /.+@.+\..+/.test(email)], ['phone', phone.replace(/\D/g, '').length >= 10]].forEach(function (c) {
         var el = f.elements[c[0]]; if (el) { el.classList.toggle('er', !c[1]); if (!c[1]) bad = true; }
       });
       if (bad) { var first = $('.er', f); if (first) first.focus(); return; }
       var svc = f.getAttribute('data-service') || 'Free estimate';
-      if (window.TSBActivate) window.TSBActivate.open(svc, { name: name, email: email, phone: phone });
+      if (window.TSBActivate) window.TSBActivate.open(svc, { name: name, email: email, phone: phone, verified: true });
     });
   });
 
