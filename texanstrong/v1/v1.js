@@ -155,3 +155,20 @@
     $$('video[autoplay]').forEach(function (v) { io.observe(v); });
   }
 })();
+/* project panels: hover/focus/click expands; auto-rotates while visible */
+document.querySelectorAll('[data-pj]').forEach(function (row) {
+  var items = [].slice.call(row.children), i = 0, hover = false, vis = false;
+  function set(n) { i = n; items.forEach(function (el, k) { el.classList.toggle('on', k === n); }); }
+  items.forEach(function (el, k) {
+    el.addEventListener('mouseenter', function () { hover = true; set(k); });
+    el.addEventListener('focus', function () { set(k); });
+    el.addEventListener('click', function (e) { if (!el.classList.contains('on')) { e.preventDefault(); set(k); } });
+  });
+  row.addEventListener('mouseleave', function () { hover = false; });
+  new IntersectionObserver(function (es) { vis = es[0].isIntersecting; }, { threshold: .3 }).observe(row);
+  setInterval(function () { if (vis && !hover && !matchMedia('(prefers-reduced-motion: reduce)').matches) set((i + 1) % items.length); }, 4500);
+});
+/* underline draw-in */
+document.querySelectorAll('.cr').forEach(function (s) {
+  new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { s.classList.add('in'); o.disconnect(); } }, { threshold: .35 }).observe(s);
+});
