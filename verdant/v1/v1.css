@@ -444,3 +444,7 @@ h3{font-size:36px;line-height:43.2px;font-weight:400;text-transform:uppercase;co
 @media (min-width:768px) and (max-width:1024px){.c1 .im .ref{padding-right:460px}}
 .tes .rz-s{color:var(--oro)}.tes .rz-r{margin-top:26px}.tes-t blockquote{margin:26px 0 36px}.tes .rz-m{margin-top:24px}
 @media(max-width:767px){.tes-bg{top:318px}}
+/* Tu terreno despues de Naturaleza: titulo alineado con el texto de la ficha y aire bajo el texto anterior */
+@media(min-width:1025px) and (max-width:1599px){.cas h2,.cas .sub{left:75px}}
+@media(max-width:1024px){.nat+.cas{margin-top:130px}}
+@media(max-width:767px){.nat+.cas{margin-top:225px}}

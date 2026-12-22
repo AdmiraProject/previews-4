@@ -3,7 +3,7 @@
 .h1{height:calc(150svh + 100svh);position:relative}
 .h1-p{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate;display:flex;align-items:flex-end}
 .h1-v,.h1-v>*{position:absolute;inset:0;width:100%;height:100%}.h1-v{z-index:-2;background:#0b140e}.h1-v>*{object-fit:cover}
-.h1-p:before{content:"";position:absolute;inset:auto 0 0;height:70%;z-index:-1;background:radial-gradient(75% 75% at 0 100%,rgba(0,0,0,.55),transparent),linear-gradient(to top,rgba(0,0,0,.66),transparent)}.h1-p:after{content:"";position:absolute;inset:0 0 auto;height:15rem;z-index:-1;background:linear-gradient(rgba(0,0,0,.36),transparent)}
+.h1-p:before{content:"";position:absolute;inset:auto 0 0;height:56%;z-index:-1;background:radial-gradient(60% 80% at 0 100%,rgba(0,0,0,.58),transparent),linear-gradient(to top,rgba(0,0,0,.42),transparent 70%)}.h1-p:after{content:"";position:absolute;inset:0 0 auto;height:15rem;z-index:-1;background:linear-gradient(rgba(0,0,0,.36),transparent)}
 .h1-t{width:100%;padding:5rem 1rem 4rem;text-shadow:0 1px 40px rgba(0,0,0,.45)}.h1-t h1{font-size:var(--fs-11);line-height:1rem;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);margin-bottom:1rem}
 .h1-w{display:grid;max-width:48rem}.h1-w p{grid-area:1/1;opacity:0;visibility:hidden}.h1-w p:first-child{opacity:1;visibility:visible}
 .cue{position:absolute;left:50%;bottom:2rem;transform:translateX(-50%);display:flex;align-items:center;gap:.75rem;font-size:var(--fs-10);line-height:1.5;letter-spacing:.3em;text-transform:uppercase}
@@ -42,7 +42,7 @@
 .ub-l button{display:flex;align-items:center;gap:1rem;text-align:left;opacity:.6;transition:opacity .5s}.ub-l button:hover{opacity:.9}.ub-l .on{opacity:1}.ub-l .circ{flex:none;width:4rem;height:4rem;border-color:var(--line);transition:border-color .5s,color .5s}.ub-l .on .circ{border-color:var(--acc);color:var(--acc)}.ub-l svg{width:1.75rem;height:1.75rem}.ub-l b{display:block;font-weight:400;font-family:var(--disp);letter-spacing:var(--ls-d);font-size:var(--fs-base);line-height:1.5}.ub-l small{display:block;margin-top:.25rem;font-size:var(--fs-xs);line-height:1rem;letter-spacing:.18em;text-transform:uppercase}
 @media(min-width:640px){.ub-t{min-height:22rem}}@media(min-width:1024px){.ub-t{min-height:24rem}.ub-l{margin-top:4rem}.ub-l .circ{width:5rem;height:5rem}.ub-l svg{width:2rem;height:2rem}.ub-l b{font-size:var(--fs-lg);line-height:1.75rem}}
 /* 8 palabras fijas */
-.wd{position:relative}.wd-p{position:relative;isolation:isolate;min-height:100vh;display:flex;align-items:center;padding:2.5rem 1rem;overflow:hidden}.wd-b{position:absolute;inset:0;z-index:-1;background:url(../../assets/img/r-terraza-noche.webp) center/cover}.wd-b:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 50%,rgba(0,0,0,.42),rgba(0,0,0,.12))}
+.wd{position:relative}.wd-p{position:relative;isolation:isolate;min-height:100vh;display:flex;align-items:center;padding:2.5rem 1rem;overflow:hidden}.wd-b{position:absolute;inset:0;z-index:-1;background:url(../../assets/img/r-asadores.webp) center/cover}.wd-b:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 50%,rgba(0,0,0,.42),rgba(0,0,0,.12))}
 .wd-l{width:100%;display:flex;flex-direction:column;gap:1.25rem;align-items:center;text-align:center;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.55)}.wd-l h2{text-wrap:balance;font-family:var(--disp);letter-spacing:var(--ls-d);font-size:clamp(2.1rem,4.1vw,4.1rem);line-height:1.06}.wd-l h3{font-family:var(--scr);letter-spacing:var(--ls-s);font-size:clamp(2.4rem,4.2vw,4.2rem);line-height:1.15;color:#e2a724}.wd-l p{max-width:42rem;margin:.25rem auto 0;font-size:var(--fs-sm);line-height:1.625;color:#fff}
 @media(min-width:640px){.wd-l p{font-size:var(--fs-xl)}}@media(min-width:1024px){.wd-l p{font-size:var(--fs-lg)}}
 @media(prefers-reduced-motion:no-preference){.js .wd{height:calc(100vh + 800px)}.js .wd-p{position:sticky;top:0;height:100vh}.js .wd-l>*{opacity:0}}
@@ -70,3 +70,6 @@
 .ts-e{margin-top:1rem;font-size:var(--fs-11);line-height:1rem;color:var(--soft)}
 @media(min-width:640px){.ts-l li{flex-basis:calc(50% - .75rem)}}@media(min-width:1024px){.ts-h{margin-bottom:4rem}.ts-l{gap:2rem}.ts-l li{flex-basis:calc((100% - 4rem)/3);padding:2rem}.ts-l blockquote{font-size:var(--fs-2xl);line-height:1.3333}}
 .ts .rz-s{color:var(--gold)}.ts .rz-r{margin-top:1.5rem}.ts-w .rz-f{width:3.5rem;height:3.5rem}
+/* pelicula de dia: texto siempre legible */
+.h1-t h1{color:#fff;text-shadow:0 0 1rem rgba(0,0,0,.55),0 0 .25rem rgba(0,0,0,.4)}.h1-w .h-section{text-shadow:0 0 2rem rgba(0,0,0,.5),0 0 .5rem rgba(0,0,0,.25)}
+.wd-b{box-shadow:inset 0 0 0 100vmax rgba(8,16,10,.34)}
