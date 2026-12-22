@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
-  var BASE = document.currentScript.src.replace(/v1\/v1\.js.*$/, ""), root = document.documentElement, calm = matchMedia("(prefers-reduced-motion: reduce)").matches, phone = matchMedia("(max-width:599px)");
+  var BASE = document.currentScript.src.replace(/[^\/]+\/v1\.js.*$/, ""), root = document.documentElement, calm = matchMedia("(prefers-reduced-motion: reduce)").matches, phone = matchMedia("(max-width:599px)");
   function seen(el, fn, th) { new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: th || .25 }).observe(el); }
 
   /* encabezado y botón fijo */
