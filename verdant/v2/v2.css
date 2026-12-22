@@ -375,3 +375,5 @@ html:not(.js) .pr-s{height:auto}html:not(.js) .pr-m{position:relative;width:100%
 h1.hero:not([data-h1]){color:var(--arena)!important;text-shadow:0 0 2.5rem rgba(0,0,0,.4)}
 .ch button[aria-pressed=true]{background:#8a693d!important;border-color:#8a693d!important;color:var(--vain)!important}
 @media(min-width:601px){.hi-sh{background:linear-gradient(100deg,rgba(0,0,0,.66),rgba(0,0,0,.5) 50%,rgba(0,0,0,.14) 85%),linear-gradient(rgba(0,0,0,.18),transparent 40%)}}
+.te .rz-s{color:var(--oro)}.te .rz-n,.te .rz-r{color:var(--pino)}.te .rz-r{margin:0 auto .5rem 2.5rem}.te .rz-m{color:var(--pino)}
+@media(max-width:767px){.te-h{flex-direction:column;align-items:flex-start;gap:1.25rem}.te .rz-r{margin:0}}

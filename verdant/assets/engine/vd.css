@@ -44,3 +44,20 @@
 .vd-box figcaption{display:flex;justify-content:space-between;gap:20px;padding-top:18px;font-size:14px}.vd-dlg .vd-prev,.vd-dlg .vd-next{position:absolute;top:50%;margin-top:-28px;width:56px;height:56px;display:grid;place-items:center;left:16px}.vd-dlg .vd-next{left:auto;right:16px}.vd-box svg{width:26px}
 @media(max-width:700px){:root{--vd-plan-h:64vh;--vd-tour-h:66vh}.vd-in{padding:64px 22px 32px}.vd-in h2{font-size:32px}.vd-box figure{padding:64px 0 24px}.vd-box figcaption{padding:16px 20px 60px}.vd-dlg .vd-prev,.vd-dlg .vd-next{top:auto;bottom:12px}.vd-tour .vd-th{flex-basis:132px}.vd-cap{left:16px;bottom:78px}.vd-cap b{font-size:23px}.vd-hs span{display:none}.vd-tnav{right:14px;bottom:14px}.vd-legend{gap:8px 16px;font-size:13px}.vd-mock{margin-left:0;width:100%}}
 @media(prefers-reduced-motion:reduce){.vd-hs i:after{animation:none}.vd-in,.vd-dlg,.vd-scene{transition:none}}
+
+/* reseñas (compartido) */
+.rz-s{position:relative;display:inline-block;line-height:0;white-space:nowrap;flex:none}
+.rz-s>span{display:block;white-space:nowrap}
+.rz-s>span:first-child{opacity:.25}
+.rz-s>span+span{position:absolute;left:0;top:0;overflow:hidden;width:calc(var(--n)/5*100%)}
+.rz-s svg{display:inline-block;width:18px;height:17px;margin-right:3px}
+.rz-n{display:flex;align-items:center;gap:10px}
+.rz-n b{font-weight:600;font-size:16px;line-height:20px;color:inherit}
+.rz-l{margin-left:auto;line-height:0;flex:none}
+.rz-l svg{width:24px;height:24px}
+.rz-f{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover;display:block}
+.rz-r{display:flex;flex-wrap:wrap;gap:12px 32px}
+.rz-i{display:inline-flex;align-items:center;gap:10px;font-size:15px;line-height:20px}
+.rz-i>svg{width:22px;height:22px;flex:none}
+.rz-i b{font-weight:600;font-size:18px}
+.rz-m{font-size:12px;line-height:18px;margin-top:20px;opacity:.75}
