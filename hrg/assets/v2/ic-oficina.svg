@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="165" viewBox="0 0 165 165" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#ebebeb" stroke="#4a4a4a" stroke-width="2" d="M97 71h20a3 3 0 0 1 3 3v45H97"/>
+<path fill="#fff" stroke="#4a4a4a" stroke-width="2" d="M103.500 80h9v7h-9zM103.500 95h9v7h-9z"/>
+<path fill="#fff" d="M50 46h47v73H50z"/><path fill="#f1f1f1" d="M50 46h8v73h-8z"/>
+<path stroke="#4a4a4a" stroke-width="2" d="M50 74V48a3 3 0 0 1 3-3h41a3 3 0 0 1 3 3v71M50 77.500v.1M50 81v38M38 119h26M83 119h44"/>
+<path fill="#ebebeb" stroke="#4a4a4a" stroke-width="2" d="M58 54h8v8h-8zM69.500 54h8v8h-8zM81 54h8v8h-8zM58 69h8v8h-8zM69.500 69h8v8h-8zM81 69h8v8h-8z"/>
+<path fill="#ebebeb" stroke="#4a4a4a" stroke-width="2" d="M64 119V95h19v24Z"/><path stroke="#4a4a4a" stroke-width="2" d="M73.500 95v24"/>
+<path fill="#fff" stroke="#4a4a4a" stroke-width="2" d="M59 85h29l4 8.500a3.300 3.300 0 0 1-6.200 1.500 3.900 3.900 0 0 1-6.200 0 3.900 3.900 0 0 1-6.100 0 3.900 3.900 0 0 1-6.200 0A3.900 3.900 0 0 1 61 95a3.300 3.300 0 0 1-6-1.500Z"/>
+<path stroke="#dedede" stroke-width="2" d="m67.500 87-1.700 5.500M79.500 87l1.700 5.500M73.500 87v5.500"/>
+</svg>

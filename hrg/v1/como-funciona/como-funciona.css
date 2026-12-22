@@ -1,0 +1,4 @@
+/* cómo funciona */
+.bnd{margin-top:60px;background:var(--dcy);color:var(--white)}.bnd .iw{display:grid;grid-template-columns:560px 560px;column-gap:160px;align-items:center;min-height:380px}.bnd h2{color:var(--mint)}.bnd p{margin-top:24px}.bnd .ib{margin-top:48px;background:var(--mint);color:var(--night);padding:0;min-width:209px}.bnd .ig{align-self:start;padding:40px 0}.bnd .ig img{height:268px}
+@media(max-width:1399px){.bnd .iw{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:80px}}
+@media(max-width:599px){.bnd{margin-top:48px}.bnd .iw{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-top:48px;padding-bottom:48px;gap:73px}.bnd .ig{order:-1;align-self:stretch;padding:0}.bnd .ig img{height:167px}.bnd .ib{width:100%}.fq2{margin-top:48px}}

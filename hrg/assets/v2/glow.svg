@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1189" viewBox="0 0 1440 1189">
+<defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(720 630) scale(720 500)">
+<stop offset="0" stop-color="#a88ce2" stop-opacity=".55"/><stop offset=".18" stop-color="#a88ce2" stop-opacity=".47"/><stop offset=".4" stop-color="#a88ce2" stop-opacity=".27"/><stop offset=".62" stop-color="#a88ce2" stop-opacity=".11"/><stop offset=".82" stop-color="#a88ce2" stop-opacity=".03"/><stop offset="1" stop-color="#a88ce2" stop-opacity="0"/></radialGradient></defs>
+<path fill="url(#g)" d="M0 0h1440v1189H0z"/>
+</svg>
