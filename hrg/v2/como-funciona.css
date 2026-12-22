@@ -92,8 +92,7 @@
 
 /* resenas: cara, estrellas y perfil */
 .est{display:block;width:92px;height:17px;background:#f5a623;-webkit-mask:url(../assets/redes/estrellas.svg) left center/contain no-repeat;mask:url(../assets/redes/estrellas.svg) left center/contain no-repeat}
-.quien.q{height:78px}
-.quien .est{margin-top:4px}
+.quien .est{position:absolute;right:-8px;top:32px;width:76px;height:14px}
 .firma{position:absolute;left:calc(20px + 4%);bottom:5%;display:flex;align-items:center;gap:10px;pointer-events:none}
 .vid.on .firma{display:none}
 @media(max-width:767px){.firma{left:calc(20px + 3.5%);bottom:3%;gap:5px}.firma .est{width:50px;height:10px}.firma .red{width:12px!important;height:12px!important}}
