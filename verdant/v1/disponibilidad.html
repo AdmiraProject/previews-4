@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Disponibilidad | Verdant Residencial</title>
+<meta name="description" content="Plano interactivo de Verdant: filtra los terrenos por sección, superficie, estatus y cercanía a áreas verdes, y agenda tu visita.">
+<meta name="theme-color" content="#d2c7bb">
+<link rel="icon" href="../assets/brand/iso-oliva.png">
+<link rel="preload" href="fonts/barlow-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/engine/vd.css">
+<link rel="stylesheet" href="v1.css">
+<link rel="stylesheet" href="paginas-a.css">
+</head>
+<body class="p-disponibilidad">
+<a class="skip" href="#main">Ir al contenido</a>
+<div class="aviso" id="aviso"><div class="aviso-w"><a class="aviso-i" href="contacto.html"><span>Showroom en Centro Comercial Altacia</span><i class="aviso-a"></i></a><a class="aviso-i" href="avance.html"><span>Avance de obra: 1 de diciembre</span><i class="aviso-a"></i></a><a class="aviso-i" href="recorrido-virtual.html"><span>Haz el recorrido virtual</span><i class="aviso-a"></i></a></div><button type="button" class="aviso-x" aria-label="Cerrar avisos"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m.5.5 15 15M15.5.5l-15 15"/></svg></button></div>
+<header class="hd" id="hd">
+<a class="hd-logo" href="index.html" aria-label="Verdant Residencial, inicio"><img class="l-b" src="../assets/brand/logo-blanco.png" alt="" width="150" height="33"><img class="l-n" src="../assets/brand/logo-verde.png" alt="" width="150" height="33"></a>
+<div class="hd-r">
+<div class="hd-b"><button type="button" class="btn btn-k" data-info><span>Pide información</span></button><button type="button" class="btn btn-g" data-visita><span>Agenda tu visita</span></button><a class="hd-pin" href="ubicacion.html" aria-label="Ubicación"><svg viewBox="0 0 16 23.5" width="16" height="23.5" fill="none" stroke="currentColor"><path d="M8 22.6C5.6 18.4.6 12.7.6 7.9a7.4 7.4 0 0 1 14.8 0c0 4.8-5 10.5-7.4 14.7Z"/><circle cx="8" cy="7.9" r="3"/></svg></a></div>
+<a class="hd-i" href="tel:+524291522866" aria-label="Llamar"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor"><path d="M6.2 1.4 9 6.1c.3.6.2 1.2-.3 1.6L7 9.2c1.1 2.3 3 4.3 5.6 5.7l1.6-1.7c.4-.5 1.1-.6 1.6-.3l4.7 2.8c.6.4.7 1.1.3 1.7l-1.9 2.6c-.5.7-1.3 1-2.1.8C9.2 19 3 12.7 1.2 5.2c-.2-.8.1-1.6.8-2.1l2.6-1.9c.5-.4 1.3-.3 1.6.2Z"/></svg></a><a class="hd-i" href="ubicacion.html" aria-label="Ubicación"><svg viewBox="0 0 16 23.5" width="16" height="23.5" fill="none" stroke="currentColor"><path d="M8 22.6C5.6 18.4.6 12.7.6 7.9a7.4 7.4 0 0 1 14.8 0c0 4.8-5 10.5-7.4 14.7Z"/><circle cx="8" cy="7.9" r="3"/></svg></a><a class="hd-i" href="https://wa.me/524291522866" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M13 1.6A11.3 11.3 0 0 0 3.3 18.7L1.7 24.4l5.9-1.5A11.3 11.3 0 1 0 13 1.6Zm0 2.1a9.2 9.2 0 1 1-4.9 17l-.4-.2-3 .8.8-2.9-.3-.5A9.2 9.2 0 0 1 13 3.7ZM9 7.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8 0 1.7 1.2 3.3 1.4 3.500.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.100.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4l-2.3-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2.1-1.9-2.4-.2-.4 0-.5.1-.7l.6-.6.3-.6v-.6L10.5 8.2c-.3-.6-.5-.5-.7-.5H9Z"/></svg></a>
+<div class="hd-c"><button type="button" class="hd-cb" aria-expanded="false" aria-controls="hdc">Tel<i></i></button><ul id="hdc"><li><a href="tel:+524291522866">429 152 2866</a></li><li><a href="https://wa.me/524291522866" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+<button type="button" class="hd-n" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i><b></b></i></button>
+</div>
+<a class="hd-w" href="https://wa.me/524291522866" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M13 1.6A11.3 11.3 0 0 0 3.3 18.7L1.7 24.4l5.9-1.5A11.3 11.3 0 1 0 13 1.6Zm0 2.1a9.2 9.2 0 1 1-4.9 17l-.4-.2-3 .8.8-2.9-.3-.5A9.2 9.2 0 0 1 13 3.7ZM9 7.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8 0 1.7 1.2 3.3 1.4 3.500.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.100.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4l-2.3-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2.1-1.9-2.4-.2-.4 0-.5.1-.7l.6-.6.3-.6v-.6L10.5 8.2c-.3-.6-.5-.5-.7-.5H9Z"/></svg></a>
+<div class="hd-m"><button type="button" class="btn btn-k" data-info><span>Pide información</span></button><button type="button" class="btn btn-g" data-visita><span>Agenda tu visita</span></button></div>
+</header>
+<nav class="menu" id="menu" aria-label="Menú principal" inert>
+<div class="menu-in"><div class="menu-w">
+<div class="mr has-s"><div class="mr-t"><a class="mr-a" href="terrenos.html"><small>01</small><em>Terrenos</em></a><button type="button" class="mr-p" aria-label="Más de Terrenos" aria-expanded="false"></button></div><ul><li><a href="terrenos.html">Los terrenos</a></li><li><a href="disponibilidad.html">Disponibilidad</a></li></ul></div>
+<div class="mr"><div class="mr-t"><a class="mr-a" href="amenidades.html"><small>02</small><em>Amenidades</em></a></div></div>
+<div class="mr"><div class="mr-t"><a class="mr-a" href="galeria.html"><small>03</small><em>Galería</em></a></div></div>
+<div class="mr"><div class="mr-t"><a class="mr-a" href="recorrido-virtual.html"><small>04</small><em>Recorrido virtual</em></a></div></div>
+<div class="mr"><div class="mr-t"><a class="mr-a" href="ubicacion.html"><small>05</small><em>Ubicación</em></a></div></div>
+<div class="mr"><div class="mr-t"><a class="mr-a" href="avance.html"><small>06</small><em>Avance de obra</em></a></div></div>
+<div class="mr has-s"><div class="mr-t"><a class="mr-a" href="nosotros.html"><small>07</small><em>Verdant</em></a><button type="button" class="mr-p" aria-label="Más de Verdant" aria-expanded="false"></button></div><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="preguntas.html">Preguntas</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="aviso-de-privacidad.html">Aviso de privacidad</a></li></ul></div>
+</div><div class="menu-f"><p>Síguenos</p><div class="menu-s"><a href="https://www.facebook.com/people/Verdant-Residencial/61580616519097/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M14.7 23.2V14h3.2l.5-3.7h-3.7V8c0-1.1.3-1.8 1.8-1.8h2V2.9c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H7.8V14H11v9.2h3.7Z"/></svg></a><a href="https://www.instagram.com/verdantresidencial/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3.3" y="3.3" width="19.4" height="19.4" rx="5.6"/><circle cx="13" cy="13" r="4.5"/><circle cx="18.7" cy="7.3" r=".7" fill="currentColor" stroke-width="1"/></svg></a><a href="https://wa.me/524291522866" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M13 1.6A11.3 11.3 0 0 0 3.3 18.7L1.7 24.4l5.9-1.5A11.3 11.3 0 1 0 13 1.6Zm0 2.1a9.2 9.2 0 1 1-4.9 17l-.4-.2-3 .8.8-2.9-.3-.5A9.2 9.2 0 0 1 13 3.7ZM9 7.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8 0 1.7 1.2 3.3 1.4 3.500.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.100.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4l-2.3-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2.1-1.9-2.4-.2-.4 0-.5.1-.7l.6-.6.3-.6v-.6L10.5 8.2c-.3-.6-.5-.5-.7-.5H9Z"/></svg></a><a href="mailto:info@verdant.com" aria-label="Correo"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="21" height="16" rx="2"/><path d="m3.5 7 9.5 7 9.5-7"/></svg></a><a href="https://www.google.com/maps/search/?api=1&query=21.11864,-101.6164" aria-label="Mapa" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 24c-2.5-4.3-7.8-9.3-7.8-14.2a7.8 7.8 0 0 1 15.6 0C20.8 14.7 15.5 19.7 13 24Z"/><circle cx="13" cy="9.8" r="2.8"/></svg></a></div></div></div>
+</nav>
+<main id="main">
+<section class="cab rv"><h1>Disponibilidad</h1><p>Filtra, toca un lote y mira dónde queda. Si te gusta, agenda tu visita con ese número.</p></section>
+<section class="dis" id="dis">
+<form class="fil" id="fil" aria-label="Filtros">
+<div class="fil-a"><div class="cam"><label for="f-sec">Sección</label><select id="f-sec"><option value="">Todas</option><option value="A">Sección A</option><option value="B">Sección B</option><option value="C">Sección C</option><option value="D">Sección D</option></select></div><div class="cam"><label for="f-st">Estatus</label><select id="f-st"><option value="">Todos</option><option value="d">Disponible</option><option value="a">Apartado</option><option value="n">No disponible</option></select></div></div>
+<div class="fil-m" id="fil-m"><div class="cam"><label for="f-min">Desde</label><select id="f-min"><option value="">Sin mínimo</option><option value="160">160 m²</option><option value="180">180 m²</option><option value="200">200 m²</option><option value="220">220 m²</option><option value="240">240 m²</option><option value="260">260 m²</option><option value="280">280 m²</option><option value="300">300 m²</option></select></div><div class="cam"><label for="f-max">Hasta</label><select id="f-max"><option value="">Sin máximo</option><option value="160">160 m²</option><option value="180">180 m²</option><option value="200">200 m²</option><option value="220">220 m²</option><option value="240">240 m²</option><option value="260">260 m²</option><option value="280">280 m²</option><option value="300">300 m²</option></select></div></div>
+<div class="fil-b"><label class="che"><input type="checkbox" id="f-ver"><i></i><span>Junto a áreas verdes</span></label><p class="cta" id="cta" role="status" aria-live="polite"></p><button type="button" class="lim" id="lim" hidden>Quitar filtros</button></div>
+</form>
+<div class="pla" id="pla"><div id="mapa"></div>
+<button type="button" class="amp" id="amp" aria-pressed="false">Ampliar plano</button>
+<aside class="lot" id="ficha" aria-label="Lote elegido" tabindex="-1" hidden></aside></div>
+<p class="avi">Confirma la disponibilidad con un asesor.</p>
+</section>
+<section class="lis" id="lis"><div class="lis-h"><h2 id="lis-t">Lotes</h2><p>Datos de muestra.</p></div>
+<ul class="lis-g" id="lis-g"></ul>
+<div class="vac" id="vac" hidden><h3>Ningún lote coincide</h3><p>Amplía la superficie o cambia de sección.</p><button type="button" class="btn btn-o" id="vac-b"><span>Quitar filtros</span></button></div>
+<button type="button" class="btn btn-o" id="mas" hidden><span>Ver más lotes</span></button>
+<noscript><p>Para ver el plano activa JavaScript, o escríbenos por WhatsApp al 429 152 2866.</p></noscript></section>
+<section class="cierre rv"><div class="cierre-c"><div class="cierre-g"><h2>¿Dudas entre dos lotes?</h2><p>Míralos en la maqueta del showroom, en Centro Comercial Altacia, planta baja.</p><button type="button" class="btn btn-g a-cta" data-visita><span>Agenda tu visita</span></button></div><i class="cierre-t"></i></div></section><nav class="miga" aria-label="Ruta"><a href="index.html">Inicio</a> &gt; <span aria-current="page">Disponibilidad</span></nav>
+</main>
+<footer class="ft">
+<div class="ft-w">
+<a class="ft-top" href="#main">Subir</a>
+<div class="ft-i">
+<address>Verdant Residencial<br>Blvd. Juan Vicente Valtierra<br>León, Guanajuato<br>Showroom: Altacia, planta baja</address>
+<div class="ft-l"><img src="../assets/brand/logo-verde-claro.png" alt="Verdant Residencial" width="240" height="53" loading="lazy"><span>Desarrolla Grupo ARON</span></div>
+<div class="ft-c"><span>T <a href="tel:+524291522866">429 152 2866</a></span><span>W <a href="https://wa.me/524291522866" target="_blank" rel="noopener">WhatsApp</a></span><span>E <a href="mailto:info@verdant.com">info@verdant.com</a></span></div>
+</div>
+<div class="ft-s">
+<p>Síguenos</p>
+<div class="ft-r"><a href="https://www.facebook.com/people/Verdant-Residencial/61580616519097/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M14.7 23.2V14h3.2l.5-3.7h-3.7V8c0-1.1.3-1.8 1.8-1.8h2V2.9c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H7.8V14H11v9.2h3.7Z"/></svg></a><a href="https://www.instagram.com/verdantresidencial/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3.3" y="3.3" width="19.4" height="19.4" rx="5.6"/><circle cx="13" cy="13" r="4.5"/><circle cx="18.7" cy="7.3" r=".7" fill="currentColor" stroke-width="1"/></svg></a><a href="https://wa.me/524291522866" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="currentColor"><path d="M13 1.6A11.3 11.3 0 0 0 3.3 18.7L1.7 24.4l5.9-1.5A11.3 11.3 0 1 0 13 1.6Zm0 2.1a9.2 9.2 0 1 1-4.9 17l-.4-.2-3 .8.8-2.9-.3-.5A9.2 9.2 0 0 1 13 3.7ZM9 7.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8 0 1.7 1.2 3.3 1.4 3.500.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.100.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4l-2.3-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2.1-1.9-2.4-.2-.4 0-.5.1-.7l.6-.6.3-.6v-.6L10.5 8.2c-.3-.6-.5-.5-.7-.5H9Z"/></svg></a><a href="mailto:info@verdant.com" aria-label="Correo"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="21" height="16" rx="2"/><path d="m3.5 7 9.5 7 9.5-7"/></svg></a><a href="https://www.google.com/maps/search/?api=1&query=21.11864,-101.6164" aria-label="Mapa" target="_blank" rel="noopener"><svg viewBox="0 0 26 26" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 24c-2.5-4.3-7.8-9.3-7.8-14.2a7.8 7.8 0 0 1 15.6 0C20.8 14.7 15.5 19.7 13 24Z"/><circle cx="13" cy="9.8" r="2.8"/></svg></a></div>
+<form class="ft-f" id="ftf"><label for="ftn">Escríbenos por WhatsApp</label><input id="ftn" name="nombre" type="text" placeholder="Tu nombre" autocomplete="given-name"><button type="submit">Escribir</button></form>
+</div>
+<div class="ft-e"><p>2026© Verdant Residencial</p><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="preguntas.html">Preguntas</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="aviso-de-privacidad.html">Aviso de privacidad</a></li></ul></div>
+</div>
+</footer>
+<script src="../assets/engine/lots.js"></script>
+<script src="../assets/engine/vd.js"></script>
+<script src="v1.js"></script>
+<script src="paginas-a.js"></script>
+</body>
+</html>
