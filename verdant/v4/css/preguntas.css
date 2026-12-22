@@ -1,0 +1,7 @@
+/* Preguntas frecuentes */
+@media(min-width:1024px){.faq summary{min-height:calc(4.967rem - 1px)}}
+.faq a{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
+.cta .btns{gap:1rem}
+@media(max-width:1023px){.pf-s .g12{gap:2.5rem 0}}
+.pf-s .h-section{font-size:clamp(2rem,5vw,4rem)}
+@media(max-width:1023px){.faq summary{min-height:4.793rem}}

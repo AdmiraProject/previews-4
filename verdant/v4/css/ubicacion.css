@@ -1,0 +1,10 @@
+/* Ubicacion */
+.ub-p{margin-top:1.5rem;font-size:var(--fs-sm);line-height:1.25rem;color:var(--mut)}
+.ub-g{margin-top:1rem}
+.map iframe{filter:grayscale(.4) contrast(.95) brightness(.95);transition:opacity .4s}.map.is-off iframe{opacity:0}
+.ub-a .two{margin-top:3rem}
+.sh .m.r45>video{object-position:50% 50%}
+.sh .body{margin-top:1.5rem;max-width:36rem}.sh .btns{margin-top:2rem}
+.sh-g{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
+@media(min-width:1024px){.sh{align-items:stretch}.sh>.c5>.m{aspect-ratio:auto;height:100%}.sh>.c7{padding-block:.5rem}.sh-g{gap:2rem;grid-template-columns:repeat(2,minmax(0,15.5rem))}}
+.ub-i{margin:2.5rem 0 2rem}@media(min-width:1024px){.ub-i{margin:3rem 0 2rem}}

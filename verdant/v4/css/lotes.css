@@ -1,0 +1,20 @@
+/* Plano compacto (portada y terrenos). Solo variables de v4.css */
+.lt{--vd-d:#8ba05f;--vd-a:#e2a724;--vd-n:#77766f}
+.lt-h{margin-bottom:3rem;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem}.lt-h .tl{margin:-.6rem 0 -.71rem}
+.lt .g12{align-items:start}
+.lt-f{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-bottom:1.5rem}.lt-f .pills{gap:.5rem;margin:0}.lt-f .pills button{min-height:44px}
+.lt-f p{font-size:var(--fs-sm);line-height:1.25rem}.lt-f b{font-family:var(--disp);font-weight:400;font-size:var(--fs-2xl);line-height:1.25;color:var(--acc);margin-right:.25rem}
+.lt-m{--vd-r:var(--r-md);--vd-btn-r:var(--r-md);--vd-ink:#0d1611;--vd-bg:#f4eedf;--vd-line:#0d161133;--vd-acc:var(--acc);--vd-acc-ink:var(--on);--vd-stage:#a9a79f}
+.lt-m .vd-stage{height:auto;aspect-ratio:4/5;border:1px solid var(--line)}
+.lt-m .vd-legend{color:var(--fg);font-size:var(--fs-xs);line-height:1rem;padding-top:1rem;gap:.5rem 1.25rem}.lt-m .vd-legend span:before{border-radius:2px}.lt-m .vd-mock{opacity:1}
+.lt-m .vd-ref{font-size:11px;right:.75rem;bottom:.625rem;text-shadow:0 0 2px rgba(0,0,0,.7),0 1px 6px rgba(0,0,0,.75)}
+.lt-m .vd-lot.is-on{stroke:#011f14;stroke-width:1.8}
+.lt-t{color:#f4eedf;position:absolute;left:.75rem;top:.75rem;z-index:2;padding:.5rem .75rem;border-radius:var(--r-md);background:#011f14d9;font-size:var(--fs-xs);line-height:1rem;pointer-events:none;transition:opacity .3s}.lt-t.out{opacity:0}
+.lt-p .m{margin-bottom:1.5rem;border:1px solid var(--line)}.lt-p .m svg{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}.lt-p .vd-lot.is-on{stroke:#01472e;stroke-width:2.5}
+.lt-p h3{font-family:var(--disp);font-size:var(--fs-2xl);line-height:1.3333}
+.lt-s{display:flex;align-items:center;gap:.625rem;margin-top:.5rem;font-size:var(--fs-sm);line-height:1.25rem}
+.lt-p .dlb{grid-template-columns:1fr 1fr;margin-top:1.5rem;padding-top:1.5rem}
+.lt-p .note,.lt-p .btns{margin-top:1.5rem}
+.lt .dot{flex:none;width:.625rem;height:.625rem;border-radius:2px;background:var(--vd-d)}.lt .dot.is-a{background:var(--vd-a)}.lt .dot.is-n{background:var(--vd-n)}
+@media(min-width:768px){.lt-m .vd-stage{aspect-ratio:1510/855}}
+@media(min-width:1024px){.lt-h{margin-bottom:4rem}.lt-p{padding-right:1.25rem}.lt-p h3{font-size:var(--fs-3xl);line-height:1.2}}

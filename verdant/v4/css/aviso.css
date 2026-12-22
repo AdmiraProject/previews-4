@@ -1,0 +1,7 @@
+/* Aviso de privacidad */
+.av-k{display:flex;align-items:center;gap:.75rem;font-size:var(--fs-xs);line-height:1rem;letter-spacing:.22em;text-transform:uppercase}.av-k:before{content:"";width:2rem;height:1px;background:var(--acc)}
+.pr{max-width:48rem;margin:auto;line-height:1.625;color:#f5efe1d9}.pr p{margin-top:1.25rem}.pr>:first-child{margin-top:0}.pr b{font-weight:600;color:var(--fg)}
+.pr h2{font-family:var(--disp);letter-spacing:var(--ls-d);font-size:var(--fs-2xl);line-height:1.333;margin:2.5rem 0 1rem;color:var(--fg)}.pr h2+p{margin-top:0}
+.pr ul{list-style:disc;margin:1.25rem 0;padding-left:1.5rem;line-height:1.5;display:grid;gap:.5rem}.pr li::marker{color:var(--acc)}.pr a{color:var(--acc);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+@media(min-width:1024px){.pr{font-size:var(--fs-lg)}.pr h2{font-size:var(--fs-4xl);line-height:1.111}.pr ul{line-height:1.5556}}
+@media(min-width:1921px){.pr{max-width:48rem}}
