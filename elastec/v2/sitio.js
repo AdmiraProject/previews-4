@@ -72,19 +72,9 @@ var ps=$$('.paso').slice(0,-1);if(ps.length&&!quieto){var pin=function(){ps.forE
 // solicitud
 var F=$('#cot');if(F){var q=new URLSearchParams(location.search);
  if(q.get('necesito'))$$('[name=necesito]',F).forEach(function(c){if(c.value===q.get('necesito'))c.checked=true});if(q.get('ficha'))F.datos.value='Necesito la ficha técnica de los apoyos elastoméricos.';if(q.get('obra')&&['Puente','Edificio','Otra'].indexOf(q.get('obra'))>-1)F.obra.value=q.get('obra');
- function er(id,t){var e=$('#e-'+id),c=$('#'+id);e.textContent=t;e.hidden=!t;if(id!=='nec')t?c.setAttribute('aria-invalid','true'):c.removeAttribute('aria-invalid');return !t}
- function val(id){var x=function(n){return F[n].value.trim()};
-  if(id==='nombre')return er(id,x(id)?'':'Escribe tu nombre.');if(id==='pais')return er(id,x(id)?'':'Elige el país de la obra.');
-  if(id==='nec')return er(id,$$('[name=necesito]:checked',F).length?'':'Elige al menos una opción.');
-  if(id==='tel'){if(!x('tel')&&!x('correo'))return er('tel','Déjanos un WhatsApp o un correo.');return er('tel',x('tel')&&x('tel').replace(/\D/g,'').length<8?'Revisa el número: faltan dígitos.':'')}
-  if(id==='correo')return er(id,x(id)&&!/^\S+@\S+\.\S{2,}$/.test(x(id))?'Revisa el correo: debe verse como nombre@empresa.com.':'')}
- var campos=['nombre','pais','tel','correo','nec'];
- F.addEventListener('input',function(e){var id=e.target.name==='necesito'?'nec':e.target.id;if(id==='correo'&&!$('#e-tel').hidden)val('tel');if(campos.indexOf(id)>-1&&!$('#e-'+id).hidden)val(id)});
- F.addEventListener('submit',function(e){e.preventDefault();var mal=campos.filter(function(c){return !val(c)});if(mal.length){(mal[0]==='nec'?$('[name=necesito]',F):$('#'+mal[0])).focus();return}
-  var g=function(n){return F[n].value.trim()},l=['Hola, necesito una cotización.','','Nombre: '+g('nombre')];
-  [['empresa','Empresa'],['puesto','Puesto'],['pais','País'],['tel','WhatsApp'],['correo','Correo']].forEach(function(a){if(g(a[0]))l.push(a[1]+': '+g(a[0]))});
-  l.push('Necesito: '+$$('[name=necesito]:checked',F).map(function(c){return c.value}).join(', '));[['obra','Tipo de obra'],['etapa','Etapa'],['datos','Datos']].forEach(function(a){if(g(a[0]))l.push(a[1]+': '+g(a[0]))});if(F.planos.checked)l.push('Tengo planos y los adjunto en este chat.');
-  var u='https://wa.me/50687699191?text='+encodeURIComponent(l.join('\n'));try{sessionStorage.setItem('wa',u)}catch(x){}
-  window.open(u,'_blank','noopener');location.href='gracias.html'})}
-var rw=$('#rewa');if(rw){try{var u=sessionStorage.getItem('wa');if(u&&u.indexOf('https://wa.me/50687699191')===0)rw.href=u}catch(x){}}
+ function er(id,t){var e=$('#e-'+id),c=$('#'+id);e.textContent=t;e.hidden=!t;t?c.setAttribute('aria-invalid','true'):c.removeAttribute('aria-invalid')}
+ F.addEventListener('input',function(e){var id=e.target.name==='codigo'?'telefono':e.target.id,x=$('#e-'+id);if(x&&!x.hidden)er(id,Cita.revisar(F).errores[id])});
+ F.addEventListener('submit',function(e){e.preventDefault();var r=Cita.revisar(F),mal=Object.keys(r.errores).filter(function(k){er(k,r.errores[k]);return r.errores[k]});if(mal.length){$('#'+mal[0]).focus();return}
+  var x=[];[['empresa','Empresa'],['puesto','Puesto'],['pais','País'],['obra','Tipo de obra'],['etapa','Etapa'],['datos','Datos']].forEach(function(a){var v=F[a[0]].value.trim();if(v)x.push(a[1]+': '+v)});if(F.planos.checked)x.push('Tengo planos y los adjunto en este chat.');
+  Cita.abrir({tema:$$('[name=necesito]:checked',F).map(function(c){return c.value}).join(', '),datos:r.datos,extra:x,desde:e.submitter})})}
 })();

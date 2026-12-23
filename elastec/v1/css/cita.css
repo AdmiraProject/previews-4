@@ -1,0 +1,32 @@
+/* Ventana de cita: tarjeta blanca redondeada, botones de píldora y naranja, como el resto del sitio */
+.ct-dlg{--ct-letra:Figtree,system-ui,sans-serif;--ct-tinta:var(--tinta);--ct-fondo:#fff;--ct-velo:rgba(0,0,0,.6);--ct-t:.28s;--ct-e:ease;--ct-raya:#dedede;--ct-marca:var(--naranja);--ct-foco:var(--tinta);--ct-error:#c2003a}
+dialog.ct-dlg{font-weight:500;letter-spacing:.01em;display:none;place-items:center;padding:29px}dialog.ct-dlg[open]{display:grid}
+.ct-dlg .ct-caja{width:100%;max-width:560px;border-radius:20px;padding:48px;transform:translateY(24px)}.ct-dlg.ct-on .ct-caja{transform:none}
+.ct-dlg[data-paso="2"] .ct-caja{max-width:920px}
+.ct-dlg .ct-x{right:20px;top:20px;border-radius:50%;transition:background-color .25s ease}.ct-dlg .ct-x:hover{background:var(--g1)}
+.ct-dlg .ct-av i{border-radius:3px;width:32px;height:4px}
+.ct-dlg h2{font-size:40px;line-height:44px;font-weight:600;letter-spacing:-.01em;margin-top:20px;padding-right:32px;text-wrap:balance}.ct-dlg .ct-d{margin-top:10px;color:var(--gt)}
+.ct-dlg .ct-cue{margin-top:28px}.ct-dlg .ct-form{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:0;padding:0;background:none;max-width:none;border-radius:0}
+.ct-dlg .ct-f label{display:block;font-weight:700;margin-bottom:8px}
+.ct-dlg .ct-f :is(input,.ct-cod,[name=tema]){height:54px;border:2px solid var(--gl);border-radius:4px;background:#fff;padding:0 16px;width:100%;appearance:none;transition:border-color .25s ease}
+.ct-dlg .ct-f [name=tema]{padding-right:44px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231f1f1f' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 18px center}
+.ct-dlg .ct-f :is(input,[name=tema]):focus{outline:0;border-color:var(--tinta)}
+.ct-dlg .ct-mal :is(input,.ct-cod){border-color:var(--ct-error)}.ct-dlg .ct-e{font-weight:600;margin-top:6px}
+.ct-tel .ct-cod{width:94px;border:2px solid var(--gl);border-radius:4px 0 0 4px;border-right:0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231f1f1f' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;padding:0 0 0 16px}.ct-dlg .ct-f .ct-tel .ct-cod{width:94px;border-right:0;padding:0 0 0 16px;border-radius:4px 0 0 4px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231f1f1f' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.ct-cod b{font-weight:500}.ct-cod:focus-within{outline:2px solid var(--tinta);outline-offset:-2px}.ct-tel{display:flex}.ct-tel>input{border-radius:0 4px 4px 0!important;flex:1;min-width:0}
+.ct-dlg .ct-pie{display:grid;gap:8px;margin-top:10px}
+.ct-dlg .ct-b{height:52px;border:2px solid var(--naranja);border-radius:26px;background:var(--naranja);color:#fff;font-weight:700;letter-spacing:0;padding:0 28px;transition:transform .25s ease}.ct-dlg .ct-b:hover{transform:translateY(-3px)}
+.ct-dlg .ct-l{font-weight:700;letter-spacing:0;text-decoration-thickness:2px}
+.ct-dlg .ct-mes p{font-size:20px;font-weight:700}.ct-dlg .ct-mes button{border-radius:50%}.ct-dlg .ct-mes button:not(:disabled):hover{background:var(--g1)}
+.ct-dlg .ct-sem{font-size:14px;color:var(--gt);padding:12px 0 8px}
+.ct-dlg .ct-dias button{width:44px;margin:0 auto;border-radius:50%;font-weight:700;background:var(--g2);height:44px;transition:background-color .2s ease}.ct-dlg .ct-dias button:disabled{background:none;color:#a5a5a5;font-weight:500}.ct-dlg .ct-dias button:not(:disabled):hover{background:#dcdcdc}
+.ct-dlg .ct-dias{grid-auto-rows:47px;min-height:282px}.ct-dlg .ct-ht{font-size:20px;line-height:44px;font-weight:700}.ct-dlg .ct-hg p{font-size:14px;color:var(--gt);padding:12px 0 8px}.ct-dlg .ct-hg:first-of-type p{padding-top:12px}
+.ct-dlg .ct-hg button{border:2px solid var(--gl);border-radius:22px;background:#fff;font-weight:700;transition:border-color .2s ease}.ct-dlg .ct-hg button:not(:disabled):hover{border-color:var(--tinta)}.ct-dlg .ct-hg button:disabled{border-color:#e6e6e6;color:#a5a5a5}
+.ct-dlg :is(.ct-dias,.ct-hg) button[aria-pressed=true],.ct-dlg .ct-dias button[aria-pressed=true]:hover,.ct-dlg .ct-hg button[aria-pressed=true]:not(:disabled):hover{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.ct-dlg .ct-nota{color:var(--tinta);margin-bottom:18px}
+.ct-dlg[data-paso="2"] .ct-pie{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:8px 20px;margin-top:20px}.ct-dlg .ct-falta{grid-column:1/-1;margin:0}
+.ct-dlg .ct-res{border-top:2px solid var(--g1)}.ct-dlg .ct-res div{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-bottom:2px solid var(--g1)}.ct-dlg .ct-res dt{color:var(--gt)}.ct-dlg .ct-res dd{font-weight:700}.ct-dlg .ct-pl{margin:20px 0 24px}
+@media(max-width:767px){dialog.ct-dlg{padding:0;place-items:end stretch}.ct-dlg .ct-caja,.ct-dlg[data-paso="2"] .ct-caja{max-width:none;border-radius:20px 20px 0 0;padding:28px 24px 20px}.ct-dlg .ct-x{right:12px;top:12px}.ct-dlg .ct-dias{min-height:0}.ct-dlg h2{font-size:32px;line-height:36px;margin-top:16px}.ct-dlg .ct-cue{margin-top:22px}.ct-dlg .ct-form{gap:14px}.ct-dlg[data-paso="2"] .ct-pie{grid-template-columns:1fr;justify-content:stretch}}
+/* Página cotizar: correo y teléfono con la misma medida que los demás campos */
+.ca :is(input[type=email],input[type=tel]){width:100%;height:54px;border:2px solid var(--gl);border-radius:4px;background:#fff;padding:0 16px;font:inherit;color:inherit;letter-spacing:inherit;appearance:none}
+.ca.mal :is(input[type=email],input[type=tel],.ct-cod),.mal :is(input[type=email],input[type=tel],.ct-cod){border-color:#c2003a}

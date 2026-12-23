@@ -1,0 +1,30 @@
+/* Ventana de cita: la misma tarjeta de los formularios del sitio, con Poppins, línea naranja y campos grises */
+.ct-dlg{--ct-letra:var(--ff);--ct-tinta:var(--g600);--ct-fondo:#fff;--ct-velo:rgba(16,24,40,.72);--ct-t:.3s;--ct-e:ease;--ct-raya:var(--g200);--ct-marca:var(--o600);--ct-foco:var(--o700);--ct-error:#b42318}
+dialog.ct-dlg{display:none;place-items:center;padding:24px}dialog.ct-dlg[open]{display:grid}
+.ct-dlg .ct-caja{width:100%;max-width:560px;border:1px solid var(--g200);border-radius:10px;box-shadow:var(--sh-xl);padding:40px;transform:scale(.97)}.ct-dlg.ct-on .ct-caja{transform:none}
+.ct-dlg[data-paso="2"] .ct-caja{max-width:940px}
+.ct-dlg .ct-x{right:14px;top:14px;color:var(--g500);transition:color .3s}.ct-dlg .ct-x:hover{color:var(--g900)}
+.ct-dlg .ct-av i{width:28px;height:2px}
+.ct-dlg h2{font-size:2.25rem;line-height:1.2;font-weight:600;letter-spacing:-.02em;color:var(--g900);margin-top:20px;padding-right:24px;text-wrap:balance}.ct-dlg .ct-d{margin-top:8px;font-size:1.0625rem}
+.ct-dlg .ct-cue{margin-top:24px}.ct-dlg .ct-form{display:grid;gap:16px}
+.ct-dlg .ct-f label{display:block;font-size:16px;line-height:24px;font-weight:500;margin-bottom:4px}
+.ct-dlg .ct-f :is(input,[name=tema]),.ct-dlg .ct-f .ct-cod{width:100%;height:3rem;padding:.25rem 1rem;background:#f8f8fb;border:1px solid var(--g400);border-radius:6px;font-size:1.125rem;color:#000;appearance:none;transition:border-color .3s}
+.ct-dlg .ct-f [name=tema]{padding-right:2.5rem;text-overflow:ellipsis;background:#f8f8fb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 7.5l5 5 5-5' fill='none' stroke='%23101828' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center/16px}
+.ct-dlg .ct-f :is(input,[name=tema]):focus{outline:0;border-color:var(--o600);box-shadow:0 0 0 1px var(--o600)}
+.ct-dlg .ct-mal :is(input,.ct-cod){border-color:#d92d20}.ct-dlg .ct-e{margin-top:4px}
+.ct-tel{display:flex}.ct-tel>input{flex:1;min-width:0;border-radius:0 6px 6px 0!important}.ct-tel .ct-cod,.ct-dlg .ct-f .ct-tel .ct-cod{width:92px;border:1px solid var(--g400);border-right:0;border-radius:6px 0 0 6px;padding:0 0 0 1rem;font-size:1.125rem;color:#000;background:#f8f8fb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 7.5l5 5 5-5' fill='none' stroke='%23101828' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center/16px}
+.ct-cod b{font-weight:400}.ct-cod:focus-within{box-shadow:0 0 0 1px var(--o600);border-color:var(--o600)}
+.ct-dlg .ct-pie{display:grid;gap:6px;margin-top:8px}
+.ct-dlg .ct-b{min-height:52px;border:0;border-radius:10px;background:var(--o700);color:#fff;font:700 1.17rem/1.5 var(--ff);padding:.6rem 1.75rem;transition:background-color .3s,box-shadow .3s}.ct-dlg .ct-b:hover{background:var(--o800);box-shadow:0 8px 8px #10182829}
+.ct-dlg .ct-l{font-weight:500;color:var(--g700);text-decoration-color:var(--o600);text-decoration-thickness:2px;transition:color .3s}.ct-dlg .ct-l:hover{color:var(--otx)}
+.ct-dlg .ct-mes p,.ct-dlg .ct-ht{font-size:1.125rem;font-weight:600;color:var(--g900);line-height:44px}.ct-dlg .ct-mes button{color:var(--g700)}.ct-dlg .ct-mes button:not(:disabled):hover{color:var(--otx)}
+.ct-dlg .ct-sem,.ct-dlg .ct-hg p{font:500 14px/36px var(--ff);color:var(--g500)}.ct-dlg .ct-hg+.ct-hg{margin-top:6px}
+.ct-dlg .ct-dias{gap:4px;grid-auto-rows:44px;min-height:284px}.ct-dlg .ct-dias button{border-radius:6px;font-weight:600;color:var(--g900);background:var(--o50);transition:background-color .3s}.ct-dlg .ct-dias button:disabled{background:none;color:var(--g400);font-weight:400}.ct-dlg .ct-dias button:not(:disabled):hover{background:var(--o200)}
+.ct-dlg .ct-hg button{border:1px solid var(--g300);border-radius:6px;background:#fff;color:var(--g900);font-weight:500;transition:border-color .3s}.ct-dlg .ct-hg button:not(:disabled):hover{border-color:var(--o600)}.ct-dlg .ct-hg button:disabled{border-color:var(--g200);color:var(--g400)}
+.ct-dlg :is(.ct-dias,.ct-hg) button[aria-pressed=true],.ct-dlg .ct-dias button[aria-pressed=true]:hover,.ct-dlg .ct-hg button[aria-pressed=true]:not(:disabled):hover{background:var(--g900);border-color:var(--g900);color:#fff}
+.ct-dlg .ct-nota{color:var(--g900);margin-bottom:16px}
+.ct-dlg[data-paso="2"] .ct-pie{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:8px 20px;margin-top:18px}.ct-dlg .ct-falta{grid-column:1/-1;margin:0}
+.ct-dlg .ct-res{border:1px solid var(--g200);border-radius:10px;background:var(--g50);padding:6px 20px}.ct-dlg .ct-res div{padding:14px 0}.ct-dlg .ct-res div+div{border-top:1px solid var(--g200)}.ct-dlg .ct-res dt{font-size:14px;color:var(--g500)}.ct-dlg .ct-res dd{font-weight:600;font-size:1.125rem;color:var(--g900)}.ct-dlg .ct-pl{margin:18px 0 20px}
+@media(max-width:767px){dialog.ct-dlg{padding:0;place-items:stretch}.ct-dlg .ct-caja,.ct-dlg[data-paso="2"] .ct-caja{max-width:none;border:0;border-radius:0;padding:24px 16px 20px;box-shadow:none}.ct-dlg .ct-x{right:6px;top:6px}.ct-dlg .ct-dias{min-height:0}.ct-dlg h2{font-size:1.75rem;margin-top:14px}.ct-dlg .ct-cue{margin-top:20px}.ct-dlg .ct-form{gap:14px}.ct-dlg[data-paso="2"] .ct-pie{grid-template-columns:1fr;justify-content:stretch}}
+/* el teléfono con código dentro de los formularios de página */
+.frm .fld:has(.er) .err{display:block}.frm .ct-cod{height:auto}.frm .ct-cod select{padding:0;min-height:0}.frm:has(.ct-tel .er) .ct-cod{border-color:#d92d20}

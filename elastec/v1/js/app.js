@@ -65,13 +65,12 @@ const fil=$('.fil');if(fil){const bs=$$('button',fil),ts=$$('.tod .ta'),av=$('.f
 const OBRAS={"alajuelita":"Paso a desnivel de Alajuelita","ruta-27":"Puentes de la Ruta 27","city-mall":"City Mall Alajuela","torres-azenza":"Torres Azenza","paseo-metropoli":"Paseo Metrópoli","reventazon":"Represa Reventazón","rio-barranca":"Puente sobre el río Barranca","metro-santo-domingo":"Metro de Santo Domingo","metro-panama":"Metro de Panamá, Línea 1","agora-mall":"Ágora Mall"};
 const f=$('form');if(f){const q=new URLSearchParams(location.search).get('para');if(q){const o={apoyos:'Apoyos elastoméricos',juntas:'Juntas de expansión',sismica:'Protección sísmica',otra:'Otra pieza de hule',catalogo:'Catálogo de apoyos'};const c=$$('[name=necesitas]',f).find(x=>x.value===o[q]||(o[q]===undefined&&x.value===o.apoyos));if(c)c.checked=true;if(/^tipo-[a-f]$/.test(q))f.datos.value='Me interesa el apoyo tipo '+q.slice(-1).toUpperCase()+'. '}
  const ob=OBRAS[new URLSearchParams(location.search).get('obra')];if(ob&&!f.datos.value)f.datos.value='Tengo un proyecto parecido a '+ob+'. ';
- const reglas={nombre:()=>f.nombre.value.trim().length>1,pais:()=>f.pais.value!=='',necesitas:()=>$$('[name=necesitas]:checked',f).length>0,contacto:()=>{const x=f.contacto.value.trim();return/^\S+@\S+\.\S{2,}$/.test(x)||x.replace(/\D/g,'').length>=8&&/^[\d\s()+.-]+$/.test(x)}};
- const ver=k=>{const ok=reglas[k](),c=$(`[data-c=${k}]`,f);c.classList.toggle('mal',!ok);$$('input,select',c).forEach(i=>i.setAttribute('aria-invalid',!ok));return ok};
- Object.keys(reglas).forEach(k=>$(`[data-c=${k}]`,f).addEventListener('change',()=>{if($(`[data-c=${k}]`,f).classList.contains('mal'))ver(k)}));
- f.addEventListener('submit',e=>{e.preventDefault();const m=Object.keys(reglas).filter(k=>!ver(k));if(m.length){const i=$(`[data-c=${m[0]}] :is(input,select)`,f);i.focus();return}
-  const g=n=>(f[n]?.value||'').trim(),nec=$$('[name=necesitas]:checked',f).map(x=>x.value).join(', ');
-  const l=[nec==='Catálogo de apoyos'?'Hola, quiero recibir el catálogo de apoyos.':'Hola, quiero cotizar un proyecto.','',`Nombre: ${g('nombre')}`,g('empresa')&&`Empresa: ${g('empresa')}`,g('puesto')&&`Puesto: ${g('puesto')}`,`País: ${g('pais')}`,`Necesito: ${nec}`,g('obra')&&`Tipo de obra: ${g('obra')}`,g('etapa')&&`Etapa: ${g('etapa')}`,g('datos')&&`Detalle: ${g('datos')}`,f.planos.checked&&'Tengo planos. Los adjunto en este chat.',`Contacto: ${g('contacto')}`].filter(x=>x!==false&&x!==undefined&&x!==null&&(x!==''||1)).filter((x,i)=>x!==''||i===1);
-  const u=`https://wa.me/${WA}?text=${encodeURIComponent(l.join('\n'))}`;try{sessionStorage.setItem('solicitud',u)}catch(_){}
-  window.open(u,'_blank','noopener');location.href='gracias.html'})}
-const ga=$('[data-gracias]');if(ga){try{const u=sessionStorage.getItem('solicitud');if(u&&u.startsWith('https://wa.me/'+WA)){ga.href=u}}catch(_){}}
+ const cm=k=>$(`[data-c=${k}]`,f),pon=(k,t)=>{const c=cm(k);c.classList.toggle('mal',!!t);$('.er',c).textContent=t;$('input',c).setAttribute('aria-invalid',!!t)};
+ f.addEventListener('input',e=>{const c=e.target.closest('[data-c]');if(c&&c.classList.contains('mal')){const k=c.dataset.c;pon(k,Cita.revisar(f).errores[k])}});
+ f.addEventListener('submit',e=>{e.preventDefault();const r=Cita.revisar(f),m=Object.keys(r.errores).filter(k=>{pon(k,r.errores[k]);return r.errores[k]});if(m.length){$('input',cm(m[0])).focus();return}
+  const g=n=>f[n].value.trim(),nec=$$('[name=necesitas]:checked',f).map(x=>x.value);
+  const extra=[['Empresa',g('empresa')],['País',g('pais')],['Puesto',g('puesto')],['Tipo de obra',g('obra')],['Etapa',g('etapa')],['Detalle',g('datos')]].filter(x=>x[1]).map(x=>x.join(': '));if(f.planos.checked)extra.push('Tengo planos. Los adjunto en este chat.');
+  Cita.abrir({tema:nec.join(', '),datos:r.datos,extra,desde:e.submitter})})}
+// la ventana de cita cierra el menú de teléfono
+d.addEventListener('cita:abre',()=>{if(mov.classList.contains('on'))menu(false)});
 })();

@@ -21,7 +21,7 @@
     nav.classList.toggle('mopen', o); mb.setAttribute('aria-expanded', String(o));
     document.documentElement.style.overflow = o ? 'hidden' : '';
   });
-  $$('.nm a').forEach(function (a) { a.addEventListener('click', function () { if (nav.classList.contains('mopen') && !a.hasAttribute('data-solicitar')) return; nav.classList.remove('mopen'); document.documentElement.style.overflow = ''; }); });
+  $$('.nm a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('mopen'); document.documentElement.style.overflow = ''; }); });
 
   /* banda de membresías, 54.5 px/s */
   $$('.mq').forEach(function (mq) {
@@ -147,31 +147,21 @@
     new IntersectionObserver(obs(0)).observe(top1); new IntersectionObserver(obs(1)).observe(pie);
   }
 
-  /* formularios */
-  var REGLA = {
-    nombre: function (v) { return v.length > 1 ? '' : 'Escribe tu nombre.'; },
-    correo: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? '' : 'Revisa tu correo.'; },
-    telefono: function (v) { var n = v.replace(/\D/g, '').length; return n >= 8 && n <= 15 ? '' : 'Escribe un teléfono de 8 dígitos o más.'; }
-  };
+  /* formularios: al enviar se abre la ventana de cita en el calendario */
   $$('form.frm').forEach(function (f) {
     var val = function (n) { var el = f.elements[n]; return el ? el.value.trim() : ''; };
-    var marcar = function (n) { var el = f.elements[n], m = REGLA[n](val(n)); el.classList.toggle('er', !!m); el.setAttribute('aria-invalid', String(!!m)); $('.err', el.parentNode).textContent = m; return !m; };
-    f.addEventListener('input', function (e) { if (REGLA[e.target.name] && e.target.classList.contains('er')) marcar(e.target.name); });
+    var marcar = function (n, m) { var el = f.elements[n]; el.classList.toggle('er', !!m); el.setAttribute('aria-invalid', String(!!m)); $('.err', el.closest('.fld')).textContent = m; };
+    f.addEventListener('input', function (e) { var n = e.target.name === 'codigo' ? 'telefono' : e.target.name; if (f.elements[n] && f.elements[n].classList.contains('er')) marcar(n, window.Cita.revisar(f).errores[n]); });
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (['nombre', 'correo', 'telefono'].map(marcar).indexOf(false) > -1) { $('.er', f).focus(); return; }
-      var datos = { nombre: (val('nombre') + ' ' + val('apellido')).trim(), correo: val('correo'), telefono: val('telefono') }, extra = [];
-      [['empresa', 'Empresa'], ['puesto', 'Puesto'], ['pais', 'País de la obra'], ['necesidad', 'Necesito'], ['obra', 'Tipo de obra'], ['etapa', 'Etapa'], ['mensaje', 'Datos de la obra']].forEach(function (x) { if (val(x[0]) && (x[0] !== 'necesidad' || f.hasAttribute('data-gracias'))) extra.push(x[1] + ': ' + val(x[0])); });
-      if (f.hasAttribute('data-gracias')) {
-        var t = ['Hola, soy ' + datos.nombre + '. Quiero solicitar una cotización.'].concat(extra, 'Correo: ' + datos.correo, 'Teléfono: ' + datos.telefono).join('\n');
-        try { sessionStorage.setItem('elastec_solicitud', t); } catch (x) { }
-        location.href = 'gracias.html'; return;
-      }
-      window.Solicitud.abrir(val('necesidad') || f.getAttribute('data-tema'), datos, extra);
+      var r = window.Cita.revisar(f), mal = Object.keys(r.errores).filter(function (n) { marcar(n, r.errores[n]); return r.errores[n]; }), extra = [];
+      if (mal.length) { f.elements[mal[0]].focus(); return; }
+      [['empresa', 'Empresa'], ['puesto', 'Puesto'], ['pais', 'País de la obra'], ['obra', 'Tipo de obra'], ['etapa', 'Etapa'], ['mensaje', 'Datos de la obra']].forEach(function (x) { if (val(x[0])) extra.push(x[1] + ': ' + val(x[0])); });
+      /* si no cambió la opción, vale el tema exacto de la página: "Apoyo tipo B" */
+      var n = f.elements.necesidad, igual = n.options[n.selectedIndex].defaultSelected;
+      window.Cita.abrir({ tema: (igual && window.Cita.tema()) || val('necesidad'), datos: r.datos, extra: extra, desde: e.submitter });
     });
   });
-  var res = $('[data-resumen]');
-  if (res) { var s = null; try { s = sessionStorage.getItem('elastec_solicitud'); } catch (x) { } if (s) { res.textContent = s; $('[data-enviar]').href = 'https://wa.me/50687699191?text=' + encodeURIComponent(s); } }
 
   /* los videos fuera de pantalla no cargan ni corren */
   var vids = $$('video[autoplay],video[data-v]');

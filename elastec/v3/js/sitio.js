@@ -56,16 +56,11 @@ const pide=()=>{if(!turno){turno=true;requestAnimationFrame(cubre)}};addEventLis
 const f=$('#cotiza');
 if(f){const q=new URLSearchParams(location.search);const nec=q.get('necesito');if(nec)$$('[name=necesidad]',f).forEach(r=>{if(r.value===nec)r.checked=true});if(q.get('tema'))f.detalle.value=q.get('tema');
 const caja=n=>$(`[data-c="${n}"]`,f);
-const quita=n=>{const c=caja(n);c.classList.remove('mal');const e=$('.er',c);if(e)e.remove();$$('input,select',c).forEach(i=>{i.removeAttribute('aria-invalid');i.removeAttribute('aria-describedby')})};
-const pone=(n,t)=>{const c=caja(n);quita(n);c.classList.add('mal');const p=document.createElement('p');p.className='er';p.id='er-'+n;p.textContent=t;c.append(p);$$('input,select',c).forEach(i=>{i.setAttribute('aria-invalid','true');i.setAttribute('aria-describedby',p.id)})};
-const mira=()=>{const r=[];if(!f.nombre.value.trim())r.push(['nombre','Escribe tu nombre.']);if(!f.pais.value)r.push(['pais','Elige el país de la obra.']);if(!f.necesidad.value)r.push(['necesidad','Elige qué necesitas.']);
-const c=f.correo.value.trim(),w=f.whatsapp.value.replace(/\D/g,'');if(!c&&!f.whatsapp.value.trim())r.push(['correo','Déjanos un correo o un WhatsApp para responderte.']);if(c&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(c))r.push(['correo','Revisa el correo. Ejemplo: nombre@empresa.com']);if(f.whatsapp.value.trim()&&w.length<8)r.push(['whatsapp','Escribe al menos 8 dígitos, con código de país si no estás en Costa Rica.']);return r};
-let probado=false;const marca=()=>{['nombre','pais','necesidad','correo','whatsapp'].forEach(quita);const r=mira();r.forEach(x=>pone(...x));return r};
+const quita=n=>{const c=caja(n);c.classList.remove('mal');const e=$('.er',c);if(e)e.remove();$$('input,select:not([name=codigo])',c).forEach(i=>{i.removeAttribute('aria-invalid');i.removeAttribute('aria-describedby')})};
+const pone=(n,t)=>{const c=caja(n);quita(n);c.classList.add('mal');const p=document.createElement('p');p.className='er';p.id='er-'+n;p.textContent=t;c.append(p);$$('input,select:not([name=codigo])',c).forEach(i=>{i.setAttribute('aria-invalid','true');i.setAttribute('aria-describedby',p.id)})};
+let probado=false;const marca=()=>{const r=Cita.revisar(f),m=Object.keys(r.errores).filter(k=>{quita(k);if(r.errores[k])pone(k,r.errores[k]);return r.errores[k]});return{r,m}};
 f.addEventListener('input',()=>probado&&marca());f.addEventListener('change',()=>probado&&marca());
-f.addEventListener('submit',e=>{e.preventDefault();probado=true;const r=marca();$('#aviso').textContent=r.length?'Falta completar: '+r.map(x=>x[1]).join(' '):'';if(r.length){$('input,select',caja(r[0][0])).focus();return}
-const L=[['Nombre','nombre'],['Empresa','empresa'],['Puesto','puesto'],['País','pais'],['Necesito','necesidad'],['Tipo de obra','obra'],['Etapa','etapa'],['Planos','planos'],['Cargas y movimientos','cargas'],['Detalle','detalle'],['Correo','correo'],['WhatsApp','whatsapp']];
-const m='Hola, quiero cotizar para un proyecto.\n'+L.map(([t,n])=>[t,(f.elements[n].value||'').trim()]).filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n');
-const u='https://wa.me/50687699191?text='+encodeURIComponent(m);try{sessionStorage.setItem('elastec-wa',u)}catch(_){}
-window.open(u,'_blank','noopener');location.href='gracias.html'})}
-const g=$('#otra-vez');if(g){try{const u=sessionStorage.getItem('elastec-wa');if(u&&u.startsWith('https://wa.me/50687699191'))g.href=u}catch(_){}}
+f.addEventListener('submit',e=>{e.preventDefault();probado=true;const{r,m}=marca();$('#aviso').textContent=m.length?'Falta completar: '+m.map(k=>r.errores[k]).join(' '):'';if(m.length){$('input',caja(m[0])).focus();return}
+const extra=[['Empresa','empresa'],['Puesto','puesto'],['País','pais'],['Tipo de obra','obra'],['Etapa','etapa'],['Planos','planos'],['Cargas y movimientos','cargas'],['Detalle','detalle']].map(([t,n])=>[t,(f.elements[n].value||'').trim()]).filter(x=>x[1]).map(x=>x.join(': '));
+Cita.abrir({tema:f.necesidad.value,datos:r.datos,extra,desde:e.submitter})})}
 })();

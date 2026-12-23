@@ -1,0 +1,25 @@
+/* Ventana de cita: estructura común. Color, letra, bordes y movimiento van en el cita.css de cada versión. */
+html.ct-fija{overflow:hidden}html.ct-barra{scrollbar-gutter:stable}
+dialog.ct-dlg{position:fixed;inset:0;top:var(--ct-vt,0);box-sizing:border-box;width:100%;height:var(--ct-vh,100dvh);max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:auto;overscroll-behavior:contain;background:var(--ct-velo);color:var(--ct-tinta);font:400 16px/1.5 var(--ct-letra);letter-spacing:0;text-align:left;opacity:0;transition:opacity var(--ct-t) var(--ct-e);-webkit-tap-highlight-color:transparent}
+dialog.ct-dlg[open]{animation:none}dialog.ct-dlg::backdrop{background:none}dialog.ct-dlg.ct-on{opacity:1}
+.ct-dlg *,.ct-dlg ::before,.ct-dlg ::after{box-sizing:border-box}.ct-dlg :is(h2,p,dl,dd,dt){margin:0;padding:0}
+.ct-dlg :is(button,input,select){font:inherit;color:inherit;letter-spacing:inherit;margin:0}.ct-dlg :is(button,select){cursor:pointer}.ct-dlg .ct-f :is(input,select){scroll-margin:52px 0 72px}.ct-dlg button:disabled{cursor:default}
+.ct-dlg .ct-caja{position:relative;background:var(--ct-fondo);transition:transform var(--ct-t) var(--ct-e),max-width var(--ct-t) var(--ct-e),width var(--ct-t) var(--ct-e)}
+.ct-dlg :focus-visible{outline:2px solid var(--ct-foco);outline-offset:2px}.ct-dlg #ct-h:focus{outline:0}
+.ct-dlg .ct-x{position:absolute;z-index:2;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;padding:0}.ct-dlg .ct-x svg{width:24px;height:24px}
+.ct-dlg .ct-av{display:flex;gap:6px}.ct-dlg .ct-av i{width:28px;height:3px;background:var(--ct-raya);transition:background-color .3s}.ct-dlg .ct-av i.si{background:var(--ct-marca)}
+.ct-dlg .ct-cue.ct-ent{animation:ct-ent .24s var(--ct-e)}@keyframes ct-ent{from{opacity:0}}
+.ct-dlg .ct-tel{display:flex}.ct-dlg .ct-tel input{flex:1;min-width:0}
+.ct-cod{position:relative;flex:none;display:block}.ct-cod b{display:flex;align-items:center;height:100%;pointer-events:none}.ct-cod select{position:absolute!important;inset:0;width:100%!important;height:100%!important;min-height:0!important;opacity:0;cursor:pointer}
+.ct-dlg .ct-e{font-size:14px;line-height:20px;color:var(--ct-error)}.ct-dlg .ct-e:empty{display:none}
+.ct-dlg .ct-b{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:48px}
+.ct-dlg .ct-l{display:flex;align-items:center;justify-content:center;min-height:44px;background:none;border:0;padding:0 8px;text-align:center;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ct-dlg .ct-ag{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:var(--ct-hueco,40px)}
+.ct-dlg .ct-mes{display:flex;align-items:center;justify-content:space-between}.ct-dlg .ct-mes button{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;padding:0}.ct-dlg .ct-mes svg{width:20px;height:20px}.ct-dlg .ct-mes button:disabled{opacity:.25}
+.ct-dlg :is(.ct-sem,.ct-dias){display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center}
+.ct-dlg .ct-dias{grid-auto-rows:44px;min-height:264px}.ct-dlg :is(.ct-dias,.ct-hg) button{text-align:center}.ct-dlg .ct-dias button{border:0;padding:0;background:none;font-variant-numeric:tabular-nums}
+.ct-dlg .ct-hg>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ct-dlg .ct-hg button{height:44px;padding:0;font-variant-numeric:tabular-nums}
+.ct-dlg .ct-real{position:relative;height:660px}.ct-dlg .ct-real iframe{position:relative;width:100%;height:100%;border:0;display:block}.ct-dlg .ct-real p{position:absolute;inset:0;display:grid;place-items:center}
+.ct-dlg .ct-nota span{display:inline-block;border:1px solid currentColor;border-radius:4px;padding:3px 10px;font-weight:600;font-size:14px;line-height:20px}.ct-dlg :is(h2,.ct-res dd){overflow-wrap:anywhere}
+@media(max-width:767px){.ct-dlg .ct-ag{grid-template-columns:minmax(0,1fr);gap:24px}.ct-dlg .ct-dias{min-height:0}.ct-dlg .ct-pie{padding-bottom:env(safe-area-inset-bottom)}}
+@media(prefers-reduced-motion:reduce){dialog.ct-dlg,.ct-dlg *{transition:none!important}.ct-dlg .ct-cue.ct-ent{animation:none}}
